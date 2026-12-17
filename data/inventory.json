@@ -24,11 +24,12 @@
    "format": "250UN",
    "description": "",
    "unit": "Case",
-   "stock": 1,
+   "stock": 2,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://raw.githubusercontent.com/smpatel372/dessert-bar-inventory/main/images/puffs-bags-paper-handle-250-1797543255703.jpg"
+   "image": "https://raw.githubusercontent.com/smpatel372/dessert-bar-inventory/main/images/puffs-bags-paper-handle-250-1797543255703.jpg",
+   "skipAuto": false
   },
   {
    "id": "P002",
@@ -3761,12 +3762,6 @@
  ],
  "cart": [
   {
-   "id": "P001",
-   "qty": 4,
-   "auto": true,
-   "added": 1797542939480
-  },
-  {
    "id": "P002",
    "qty": 4,
    "auto": true,
@@ -5339,6 +5334,14 @@
    "added": 1797542939480
   }
  ],
- "log": [],
- "updatedAt": 1797543260766
+ "log": [
+  {
+   "t": 1797543266392,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  }
+ ],
+ "updatedAt": 1797543266394
 }
