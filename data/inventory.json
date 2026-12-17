@@ -28,7 +28,7 @@
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://raw.githubusercontent.com/smpatel372/dessert-bar-inventory/main/images/puffs-bags-paper-handle-250-1797542954296.jpg"
+   "image": "https://raw.githubusercontent.com/smpatel372/dessert-bar-inventory/main/images/puffs-bags-paper-handle-250-1797543255703.jpg"
   },
   {
    "id": "P002",
@@ -5340,5 +5340,5 @@
   }
  ],
  "log": [],
- "updatedAt": 1797542963888
+ "updatedAt": 1797543260766
 }
