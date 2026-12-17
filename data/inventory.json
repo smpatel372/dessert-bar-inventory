@@ -488,7 +488,7 @@
    "format": "12X1LT",
    "description": "",
    "unit": "Each",
-   "stock": 1,
+   "stock": 0,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
@@ -3949,7 +3949,7 @@
   },
   {
    "id": "P034",
-   "qty": 4,
+   "qty": 5,
    "auto": true,
    "added": 1797542939480
   },
@@ -5336,6 +5336,13 @@
  ],
  "log": [
   {
+   "t": 1797543353237,
+   "name": "JCE LEMON MYLOS 12X1L",
+   "change": -1,
+   "stock": 0,
+   "note": ""
+  },
+  {
    "t": 1797543266392,
    "name": "PUFFS BAGS PAPER HANDLE 250",
    "change": 1,
@@ -5343,5 +5350,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797543266394
+ "updatedAt": 1797543353238
 }
