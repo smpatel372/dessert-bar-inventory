@@ -3556,7 +3556,7 @@
    "description": "",
    "unit": "Case",
    "stock": 4,
-   "min": 2,
+   "min": 4,
    "max": 4,
    "orderFor": "Niraj",
    "image": "",
@@ -5332,6 +5332,12 @@
    "qty": 4,
    "auto": true,
    "added": 1797562557564
+  },
+  {
+   "id": "P253",
+   "qty": 1,
+   "auto": true,
+   "added": 1797563316624
   }
  ],
  "log": [
@@ -5392,5 +5398,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563310991
+ "updatedAt": 1797563316624
 }
