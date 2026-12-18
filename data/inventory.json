@@ -2546,10 +2546,10 @@
    "format": "12X340GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 3,
+   "min": 12,
+   "max": 12,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4831,7 +4831,7 @@
   },
   {
    "id": "P181",
-   "qty": 4,
+   "qty": 9,
    "auto": true,
    "added": 1797562557564
   },
@@ -5336,6 +5336,13 @@
  ],
  "log": [
   {
+   "t": 1797563685464,
+   "name": "PUFFS COOKIES&CREAM SPREAD 12X340G",
+   "change": 2,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563674627,
    "name": "PUFFS SPREAD PISTACHIO 12X360G",
    "change": 2,
@@ -5441,5 +5448,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563674630
+ "updatedAt": 1797563685466
 }
