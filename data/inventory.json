@@ -587,9 +587,9 @@
    "format": "10X250GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 2,
+   "min": 5,
+   "max": 10,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -4032,7 +4032,7 @@
   },
   {
    "id": "P041",
-   "qty": 4,
+   "qty": 8,
    "auto": true,
    "added": 1797562557563
   },
@@ -5389,6 +5389,13 @@
  ],
  "log": [
   {
+   "t": 1797565215292,
+   "name": "BISC LOTUS BISCOFF 10X250G",
+   "change": 1,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797565175670,
    "name": "PUFFS NEW DOME LIDS PLASTIC 16OZ 1M",
    "change": 49,
@@ -5669,5 +5676,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565175672
+ "updatedAt": 1797565215293
 }
