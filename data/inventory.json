@@ -24,7 +24,7 @@
    "brand": "MR. PUFFS",
    "format": "250UN",
    "unit": "Case",
-   "price": 0,
+   "price": 25,
    "stock": 2,
    "min": 1,
    "max": 5,
@@ -6379,5 +6379,5 @@
   }
  ],
  "log": [],
- "updatedAt": 1797627326396
+ "updatedAt": 1797628381223
 }
