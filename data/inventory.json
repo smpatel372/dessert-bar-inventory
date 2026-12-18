@@ -3601,9 +3601,9 @@
    "format": "12X480GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
+   "stock": 0,
    "min": 1,
-   "max": 5,
+   "max": 2,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -5254,7 +5254,7 @@
   },
   {
    "id": "P256",
-   "qty": 4,
+   "qty": 2,
    "auto": true,
    "added": 1797542939480
   },
@@ -5326,6 +5326,13 @@
   }
  ],
  "log": [
+  {
+   "t": 1797562490294,
+   "name": "PUFFS POUTINE SAUCE 12X480G",
+   "change": -1,
+   "stock": 1,
+   "note": "Edited"
+  },
   {
    "t": 1797562328946,
    "name": "PUFFS TRAY BOAT 2LB 250UN",
@@ -5418,5 +5425,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797562328948
+ "updatedAt": 1797562490295
 }
