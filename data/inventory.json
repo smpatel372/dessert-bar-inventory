@@ -3555,11 +3555,12 @@
    "format": "50X80GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
+   "stock": 4,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": ""
+   "image": "",
+   "skipAuto": false
   },
   {
    "id": "P254",
@@ -5255,12 +5256,6 @@
    "added": 1797562557564
   },
   {
-   "id": "P253",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557564
-  },
-  {
    "id": "P254",
    "qty": 1,
    "auto": true,
@@ -5341,6 +5336,27 @@
  ],
  "log": [
   {
+   "t": 1797563291494,
+   "name": "CHEESE CURDS KGL SML FRSH 50X80G",
+   "change": 1,
+   "stock": 4,
+   "note": ""
+  },
+  {
+   "t": 1797563290690,
+   "name": "CHEESE CURDS KGL SML FRSH 50X80G",
+   "change": 1,
+   "stock": 3,
+   "note": ""
+  },
+  {
+   "t": 1797563290469,
+   "name": "CHEESE CURDS KGL SML FRSH 50X80G",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
+  {
    "t": 1797563233168,
    "name": "FRIES TATERCHEF 3/8 COAT 6X4.5LB",
    "change": 1,
@@ -5376,5 +5392,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563272096
+ "updatedAt": 1797563291495
 }
