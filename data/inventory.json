@@ -614,10 +614,10 @@
    "format": "24X454GM",
    "description": "",
    "unit": "Each",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 10,
+   "min": 24,
+   "max": 48,
+   "orderFor": "Sagar",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbvDAilFN6hZ0g9s1z9RlHbyp1gFjlVyZqrFdg1Xyjw&s=10"
   },
   {
@@ -4003,7 +4003,7 @@
   },
   {
    "id": "P043",
-   "qty": 4,
+   "qty": 38,
    "auto": true,
    "added": 1797562557563
   },
@@ -5336,6 +5336,13 @@
  ],
  "log": [
   {
+   "t": 1797563518084,
+   "name": "COOKIE OREO GRINDED SMALL 24X454G",
+   "change": 9,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563371691,
    "name": "CHEESE CURDS KGL SML FRSH 50X80G",
    "change": 1,
@@ -5399,5 +5406,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563486710
+ "updatedAt": 1797563518086
 }
