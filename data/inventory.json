@@ -2130,10 +2130,10 @@
    "format": "1000UN",
    "description": "",
    "unit": "Each",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 50,
+   "min": 500,
+   "max": 1000,
+   "orderFor": "Sagar",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTepZ_Q3MMTbS59cezVapy4isqITSyq6F1cmqXVGJ1sRg&s"
   },
   {
@@ -4674,7 +4674,7 @@
   },
   {
    "id": "P151",
-   "qty": 4,
+   "qty": 950,
    "auto": true,
    "added": 1797562557563
   },
@@ -5389,6 +5389,13 @@
  ],
  "log": [
   {
+   "t": 1797565158982,
+   "name": "PUFFS PLASTIC CUPS 14-16OZ COLD 1M",
+   "change": 49,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797565095398,
    "name": "LID 8-20 OZ HOT CUP PP5 1M",
    "change": 49,
@@ -5655,5 +5662,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565105536
+ "updatedAt": 1797565158984
 }
