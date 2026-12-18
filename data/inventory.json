@@ -3806,6 +3806,20 @@
    "max": 500,
    "orderFor": "Niraj",
    "image": ""
+  },
+  {
+   "id": "Pmxsgb1fr016",
+   "name": "STRAW 8\" 3000 UNIT",
+   "category": "PACKAGING&SUPPLIES",
+   "description": "",
+   "brand": "",
+   "format": "3000 UN",
+   "unit": "Case",
+   "stock": 1000,
+   "min": 1000,
+   "max": 3000,
+   "orderFor": "Niraj",
+   "image": ""
   }
  ],
  "cart": [
@@ -5380,9 +5394,22 @@
    "qty": 960,
    "auto": true,
    "added": 1797564934401
+  },
+  {
+   "id": "Pmxsgb1fr016",
+   "qty": 2000,
+   "auto": true,
+   "added": 1797565869064
   }
  ],
  "log": [
+  {
+   "t": 1797565869063,
+   "name": "STRAW 8\" 3000 UNIT",
+   "change": 1000,
+   "stock": 1000,
+   "note": "New product"
+  },
   {
    "t": 1797565809571,
    "name": "STRAW 12\" M/SHAKE WRP SUGRCNE 8X300",
@@ -5699,5 +5726,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565809574
+ "updatedAt": 1797565869064
 }
