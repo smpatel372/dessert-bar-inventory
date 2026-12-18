@@ -615,11 +615,12 @@
    "format": "24X454GM",
    "description": "",
    "unit": "Each",
-   "stock": 1,
+   "stock": 3,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbvDAilFN6hZ0g9s1z9RlHbyp1gFjlVyZqrFdg1Xyjw&s=10"
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbvDAilFN6hZ0g9s1z9RlHbyp1gFjlVyZqrFdg1Xyjw&s=10",
+   "skipAuto": false
   },
   {
    "id": "P044",
@@ -3997,12 +3998,6 @@
    "added": 1797542939480
   },
   {
-   "id": "P043",
-   "qty": 4,
-   "auto": true,
-   "added": 1797542939480
-  },
-  {
    "id": "P044",
    "qty": 4,
    "auto": true,
@@ -5331,6 +5326,20 @@
  ],
  "log": [
   {
+   "t": 1797561730406,
+   "name": "COOKIE OREO GRINDED SMALL 24X454G",
+   "change": 1,
+   "stock": 3,
+   "note": ""
+  },
+  {
+   "t": 1797561730181,
+   "name": "COOKIE OREO GRINDED SMALL 24X454G",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
+  {
    "t": 1797561607336,
    "name": "PRVT ICE CREAM MIX VAN 229075 9X2L",
    "change": 1,
@@ -5359,5 +5368,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797561682796
+ "updatedAt": 1797561730408
 }
