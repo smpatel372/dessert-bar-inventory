@@ -3442,9 +3442,9 @@
    "format": "6X5LB",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 3,
+   "min": 5,
+   "max": 8,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -5214,7 +5214,7 @@
   },
   {
    "id": "P245",
-   "qty": 4,
+   "qty": 5,
    "auto": true,
    "added": 1797562557564
   },
@@ -5341,6 +5341,13 @@
  ],
  "log": [
   {
+   "t": 1797563141533,
+   "name": "FRIES POTATO POMPOMS 3135 6X5LB",
+   "change": 2,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797562904755,
    "name": "PUFFS SEAS LOUKOUMADES 100X145G",
    "change": 99,
@@ -5348,5 +5355,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563100290
+ "updatedAt": 1797563141534
 }
