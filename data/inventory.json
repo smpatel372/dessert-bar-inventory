@@ -402,7 +402,7 @@
    "stock": 1,
    "min": 6,
    "max": 8,
-   "orderFor": "Niraj",
+   "orderFor": "Sagar",
    "image": "",
    "skipAuto": false,
    "order": 22
@@ -6298,45 +6298,45 @@
  ],
  "log": [
   {
-   "name": "PUFFS BAGS PAPER HANDLE 250",
-   "note": "Took 1 out",
-   "by": "",
    "t": 1797628717661,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
    "change": -1,
-   "stock": 1
-  },
-  {
-   "t": 1797628712972,
    "stock": 1,
-   "name": "BAG PAPER WHITE 5LB WH105W 500",
    "note": "Took 1 out",
-   "change": -1,
    "by": ""
   },
   {
-   "by": "",
-   "t": 1797628709827,
-   "stock": 2,
    "name": "BAG PAPER WHITE 5LB WH105W 500",
-   "note": "Added 1",
-   "change": 1
+   "change": -1,
+   "stock": 1,
+   "note": "Took 1 out",
+   "by": "",
+   "t": 1797628712972
   },
   {
    "stock": 2,
+   "note": "Added 1",
+   "change": 1,
    "by": "",
+   "t": 1797628709827,
+   "name": "BAG PAPER WHITE 5LB WH105W 500"
+  },
+  {
    "t": 1797628704202,
-   "name": "PUFFS BAGS PAPER HANDLE 250",
    "note": "Took 1 out",
+   "by": "",
+   "stock": 2,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
    "change": -1
   },
   {
-   "t": 1797628699461,
-   "stock": 3,
-   "name": "PUFFS BAGS PAPER HANDLE 250",
-   "note": "Added 1",
    "change": 1,
-   "by": ""
+   "t": 1797628699461,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "stock": 3,
+   "by": "",
+   "note": "Added 1"
   }
  ],
- "updatedAt": 1797628862712
+ "updatedAt": 1797628952845
 }
