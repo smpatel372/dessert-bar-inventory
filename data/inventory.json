@@ -349,9 +349,9 @@
    "description": "",
    "unit": "Each",
    "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "min": 12,
+   "max": 12,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -3937,7 +3937,7 @@
   },
   {
    "id": "P024",
-   "qty": 4,
+   "qty": 11,
    "auto": true,
    "added": 1797562557563
   },
@@ -5692,5 +5692,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565407719
+ "updatedAt": 1797565650278
 }
