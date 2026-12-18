@@ -502,8 +502,8 @@
    "description": "",
    "unit": "Each",
    "stock": 1,
-   "min": 1,
-   "max": 5,
+   "min": 2,
+   "max": 4,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL1CTwZlgyavYxPPjphDYJWLLTPwHDJuUQiuqYNoTyJA&s=10"
   },
@@ -3960,7 +3960,7 @@
   },
   {
    "id": "P035",
-   "qty": 4,
+   "qty": 3,
    "auto": true,
    "added": 1797562557563
   },
@@ -5348,5 +5348,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797562915259
+ "updatedAt": 1797563063537
 }
