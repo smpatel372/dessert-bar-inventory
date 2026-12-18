@@ -2396,7 +2396,7 @@
    "unit": "Case",
    "stock": 1,
    "min": 1,
-   "max": 5,
+   "max": 2,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -4756,7 +4756,7 @@
   },
   {
    "id": "P170",
-   "qty": 4,
+   "qty": 1,
    "auto": true,
    "added": 1797542939480
   },
@@ -5404,5 +5404,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797561878899
+ "updatedAt": 1797562011298
 }
