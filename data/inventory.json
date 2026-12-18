@@ -615,7 +615,7 @@
    "format": "24X454GM",
    "description": "",
    "unit": "Each",
-   "stock": 3,
+   "stock": 1,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
@@ -5322,9 +5322,29 @@
    "qty": 4,
    "auto": true,
    "added": 1797542939480
+  },
+  {
+   "id": "P043",
+   "qty": 4,
+   "auto": true,
+   "added": 1797561752833
   }
  ],
  "log": [
+  {
+   "t": 1797561752832,
+   "name": "COOKIE OREO GRINDED SMALL 24X454G",
+   "change": -1,
+   "stock": 1,
+   "note": ""
+  },
+  {
+   "t": 1797561752606,
+   "name": "COOKIE OREO GRINDED SMALL 24X454G",
+   "change": -1,
+   "stock": 2,
+   "note": ""
+  },
   {
    "t": 1797561730406,
    "name": "COOKIE OREO GRINDED SMALL 24X454G",
@@ -5368,5 +5388,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797561730408
+ "updatedAt": 1797561752833
 }
