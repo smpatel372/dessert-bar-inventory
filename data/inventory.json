@@ -2602,10 +2602,10 @@
    "format": "12X250GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 4,
+   "min": 12,
+   "max": 12,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4855,7 +4855,7 @@
   },
   {
    "id": "P185",
-   "qty": 4,
+   "qty": 8,
    "auto": true,
    "added": 1797562557564
   },
@@ -5336,6 +5336,13 @@
  ],
  "log": [
   {
+   "t": 1797563569664,
+   "name": "PUFFS WAFER ROLL BUENO 12X250G",
+   "change": 3,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563518084,
    "name": "COOKIE OREO GRINDED SMALL 24X454G",
    "change": 9,
@@ -5406,5 +5413,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563518086
+ "updatedAt": 1797563569666
 }
