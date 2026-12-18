@@ -24,12 +24,11 @@
    "format": "250UN",
    "description": "",
    "unit": "Case",
-   "stock": 2,
+   "stock": 1,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://raw.githubusercontent.com/smpatel372/dessert-bar-inventory/main/images/puffs-bags-paper-handle-250-1797543255703.jpg",
-   "skipAuto": false
+   "image": ""
   },
   {
    "id": "P002",
@@ -335,8 +334,8 @@
    "description": "",
    "unit": "Case",
    "stock": 1,
-   "min": 6,
-   "max": 8,
+   "min": 1,
+   "max": 5,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -362,9 +361,9 @@
    "format": "250UN",
    "description": "",
    "unit": "Case",
-   "stock": 0,
+   "stock": 1,
    "min": 1,
-   "max": 2,
+   "max": 5,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -376,9 +375,9 @@
    "format": "250UN",
    "description": "",
    "unit": "Each",
-   "stock": 0,
+   "stock": 1,
    "min": 1,
-   "max": 2,
+   "max": 5,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeC1BE2tz9XH_W0iKL-5rKNEkYwleE5d6BFGDTa_ulvg&s"
   },
@@ -488,7 +487,7 @@
    "format": "12X1LT",
    "description": "",
    "unit": "Each",
-   "stock": 0,
+   "stock": 1,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
@@ -571,11 +570,11 @@
    "category": "PUFFS INGREDIENTS",
    "brand": "LANTIC",
    "format": "20KG",
-   "description": "Sugar Powder",
+   "description": "",
    "unit": "Each",
    "stock": 1,
    "min": 1,
-   "max": 2,
+   "max": 5,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQvJvoLcm_5TccHcbRvOgXSWc1zX2A0SdPoiEAU5e4A&s"
   },
@@ -615,12 +614,11 @@
    "format": "24X454GM",
    "description": "",
    "unit": "Each",
-   "stock": 0,
+   "stock": 1,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbvDAilFN6hZ0g9s1z9RlHbyp1gFjlVyZqrFdg1Xyjw&s=10",
-   "skipAuto": false
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbvDAilFN6hZ0g9s1z9RlHbyp1gFjlVyZqrFdg1Xyjw&s=10"
   },
   {
    "id": "P044",
@@ -2396,7 +2394,7 @@
    "unit": "Case",
    "stock": 1,
    "min": 1,
-   "max": 2,
+   "max": 5,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -3312,18 +3310,17 @@
   },
   {
    "id": "P236",
-   "name": "ICE CREAM 10L",
+   "name": "PRVT ICE CREAM MIX VAN 229075 9X2L",
    "category": "DAIRY",
    "brand": "NATREL",
    "format": "9X2LT",
    "description": "",
    "unit": "Case",
-   "stock": 3,
-   "min": 2,
+   "stock": 1,
+   "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "",
-   "skipAuto": false
+   "image": ""
   },
   {
    "id": "P237",
@@ -3369,18 +3366,17 @@
   },
   {
    "id": "P240",
-   "name": "MILK HOMO 4L",
+   "name": "PRVT MILK HOMO 2L",
    "category": "DAIRY",
    "brand": "NATREL",
    "format": "2LT",
    "description": "",
    "unit": "Case",
-   "stock": 6,
-   "min": 4,
-   "max": 4,
+   "stock": 1,
+   "min": 1,
+   "max": 5,
    "orderFor": "Niraj",
-   "image": "",
-   "skipAuto": false
+   "image": ""
   },
   {
    "id": "P241",
@@ -3601,9 +3597,9 @@
    "format": "12X480GM",
    "description": "",
    "unit": "Case",
-   "stock": 0,
+   "stock": 1,
    "min": 1,
-   "max": 2,
+   "max": 5,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -3765,1665 +3761,1584 @@
  ],
  "cart": [
   {
+   "id": "P001",
+   "qty": 4,
+   "auto": true,
+   "added": 1797562449446
+  },
+  {
    "id": "P002",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P004",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P005",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P006",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P007",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P008",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P009",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P010",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P011",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P012",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P013",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P014",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P015",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P016",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P017",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P018",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P019",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P020",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P021",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P022",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P023",
-   "qty": 7,
+   "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P024",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P025",
-   "qty": 2,
+   "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P026",
-   "qty": 2,
+   "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P027",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P028",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P029",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P030",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P031",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P032",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P033",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P034",
-   "qty": 5,
+   "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P035",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P036",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P037",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P039",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P040",
-   "qty": 1,
+   "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P041",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P042",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
+  },
+  {
+   "id": "P043",
+   "qty": 4,
+   "auto": true,
+   "added": 1797562449446
   },
   {
    "id": "P044",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P045",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P046",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P047",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P048",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P049",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P050",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P051",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P052",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P053",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P054",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P055",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P056",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P057",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P058",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P059",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P060",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P061",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P062",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P063",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P064",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P065",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P066",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P067",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P068",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P069",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P070",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P071",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P072",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P073",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P074",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P075",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P076",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P077",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P078",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P079",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P080",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P081",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P082",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P083",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P084",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P085",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P086",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P087",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P088",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P089",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P090",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P091",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P092",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P093",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P094",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P095",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P096",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P097",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P098",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P099",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P100",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P101",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P102",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P103",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P104",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P105",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P106",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P107",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P108",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P109",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P110",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P111",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P112",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P113",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P114",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P115",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P116",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P117",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P118",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P119",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P120",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P121",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P122",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P123",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P124",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P125",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P126",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P127",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P128",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P129",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P130",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P131",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P132",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P133",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449446
   },
   {
    "id": "P134",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P135",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P136",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P137",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P138",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P139",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P140",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P141",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P142",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P143",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P144",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P145",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P146",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P147",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P148",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P149",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P150",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P151",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P152",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P153",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P154",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P155",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P156",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P157",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P158",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P159",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P160",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P161",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P162",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P163",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P164",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P165",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P166",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P167",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P168",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P169",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P170",
-   "qty": 1,
+   "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P171",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P172",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P173",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P174",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P175",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P176",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P177",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P178",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P179",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P180",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P181",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P182",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P183",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P184",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P185",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P186",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P187",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P188",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P189",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P190",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P191",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P192",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P193",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P194",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P195",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P196",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P197",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P198",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P199",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P200",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P201",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P202",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P203",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P204",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P205",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P206",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P207",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P208",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P209",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P210",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P211",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P212",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P213",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P214",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P215",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P216",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P217",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P218",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P219",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P220",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P221",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P222",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P223",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P224",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P225",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P226",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P227",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P228",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P229",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P230",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P231",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P232",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P233",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P234",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P235",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
+  },
+  {
+   "id": "P236",
+   "qty": 4,
+   "auto": true,
+   "added": 1797562449447
   },
   {
    "id": "P237",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P238",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P239",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
+  },
+  {
+   "id": "P240",
+   "qty": 4,
+   "auto": true,
+   "added": 1797562449447
   },
   {
    "id": "P241",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P242",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P243",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P244",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P245",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P247",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P248",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P249",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P250",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P251",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P252",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P253",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P254",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P255",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P256",
-   "qty": 2,
+   "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P257",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P258",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P259",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P260",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P261",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P262",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P263",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P264",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P265",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
+   "added": 1797562449447
   },
   {
    "id": "P266",
    "qty": 4,
    "auto": true,
-   "added": 1797542939480
-  },
-  {
-   "id": "P043",
-   "qty": 5,
-   "auto": true,
-   "added": 1797561752833
+   "added": 1797562449447
   }
  ],
- "log": [
-  {
-   "t": 1797562490294,
-   "name": "PUFFS POUTINE SAUCE 12X480G",
-   "change": -1,
-   "stock": 1,
-   "note": "Edited"
-  },
-  {
-   "t": 1797562328946,
-   "name": "PUFFS TRAY BOAT 2LB 250UN",
-   "change": -1,
-   "stock": 1,
-   "note": "Edited"
-  },
-  {
-   "t": 1797562315174,
-   "name": "PUFFS TRAY BOAT 3LB 250UN",
-   "change": -1,
-   "stock": 1,
-   "note": "Edited"
-  },
-  {
-   "t": 1797561878897,
-   "name": "PRVT MILK HOMO 2L",
-   "change": 4,
-   "stock": 2,
-   "note": "Edited"
-  },
-  {
-   "t": 1797561801093,
-   "name": "PRVT MILK HOMO 2L",
-   "change": 1,
-   "stock": 2,
-   "note": ""
-  },
-  {
-   "t": 1797561786751,
-   "name": "COOKIE OREO GRINDED SMALL 24X454G",
-   "change": -1,
-   "stock": 1,
-   "note": "Edited"
-  },
-  {
-   "t": 1797561752832,
-   "name": "COOKIE OREO GRINDED SMALL 24X454G",
-   "change": -1,
-   "stock": 1,
-   "note": ""
-  },
-  {
-   "t": 1797561752606,
-   "name": "COOKIE OREO GRINDED SMALL 24X454G",
-   "change": -1,
-   "stock": 2,
-   "note": ""
-  },
-  {
-   "t": 1797561730406,
-   "name": "COOKIE OREO GRINDED SMALL 24X454G",
-   "change": 1,
-   "stock": 3,
-   "note": ""
-  },
-  {
-   "t": 1797561730181,
-   "name": "COOKIE OREO GRINDED SMALL 24X454G",
-   "change": 1,
-   "stock": 2,
-   "note": ""
-  },
-  {
-   "t": 1797561607336,
-   "name": "PRVT ICE CREAM MIX VAN 229075 9X2L",
-   "change": 1,
-   "stock": 3,
-   "note": ""
-  },
-  {
-   "t": 1797561607120,
-   "name": "PRVT ICE CREAM MIX VAN 229075 9X2L",
-   "change": 1,
-   "stock": 2,
-   "note": ""
-  },
-  {
-   "t": 1797543353237,
-   "name": "JCE LEMON MYLOS 12X1L",
-   "change": -1,
-   "stock": 0,
-   "note": ""
-  },
-  {
-   "t": 1797543266392,
-   "name": "PUFFS BAGS PAPER HANDLE 250",
-   "change": 1,
-   "stock": 2,
-   "note": ""
-  }
- ],
- "updatedAt": 1797562490295
+ "log": [],
+ "updatedAt": 1797562449446
 }
