@@ -1625,11 +1625,12 @@
    "format": "2X3.1KG",
    "description": "",
    "unit": "Case",
-   "stock": 1,
+   "stock": 2,
    "min": 1,
-   "max": 5,
+   "max": 2,
    "orderFor": "Niraj",
-   "image": ""
+   "image": "",
+   "skipAuto": false
   },
   {
    "id": "P116",
@@ -4494,12 +4495,6 @@
    "added": 1797562557563
   },
   {
-   "id": "P115",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557563
-  },
-  {
    "id": "P116",
    "qty": 4,
    "auto": true,
@@ -5426,6 +5421,13 @@
  ],
  "log": [
   {
+   "t": 1797616635796,
+   "name": "POPPING BOBBA STRAWBERRY 2X3.1K",
+   "change": 1,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797616497469,
    "name": "PUFFS FLOUR 20K",
    "change": 1,
@@ -5818,5 +5820,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797616602814
+ "updatedAt": 1797616635798
 }
