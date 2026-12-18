@@ -3789,6 +3789,20 @@
    "orderFor": "Niraj",
    "image": "",
    "skipAuto": false
+  },
+  {
+   "id": "Pmxsfinaijdj",
+   "name": "PAPER BAG BROWN 8.45*6.5*14.25 INCH",
+   "category": "PACKAGING&SUPPLIES",
+   "description": "",
+   "brand": "",
+   "format": "8.45*6.5*14.25 INCH",
+   "unit": "PER PIECE",
+   "stock": 0,
+   "min": 500,
+   "max": 500,
+   "orderFor": "Niraj",
+   "image": ""
   }
  ],
  "cart": [
@@ -5363,9 +5377,22 @@
    "qty": 3,
    "auto": true,
    "added": 1797564064452
+  },
+  {
+   "id": "Pmxsfinaijdj",
+   "qty": 500,
+   "auto": true,
+   "added": 1797564544364
   }
  ],
  "log": [
+  {
+   "t": 1797564544362,
+   "name": "PAPER BAG BROWN 8.45*6.5*14.25 INCH",
+   "change": 0,
+   "stock": 0,
+   "note": "New product"
+  },
   {
    "t": 1797564407646,
    "name": "PAPER BAG BROWN",
@@ -5535,5 +5562,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564438174
+ "updatedAt": 1797564544364
 }
