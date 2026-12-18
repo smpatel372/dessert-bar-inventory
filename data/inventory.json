@@ -3458,8 +3458,8 @@
    "description": "",
    "unit": "Can",
    "stock": 1,
-   "min": 1,
-   "max": 5,
+   "min": 2,
+   "max": 4,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY3DdlSRN1UDsfHhFAeVkNqdSGxoGcrgI6TREirgWFew&s",
    "skipAuto": false
@@ -5350,7 +5350,7 @@
   },
   {
    "id": "P246",
-   "qty": 4,
+   "qty": 3,
    "auto": true,
    "added": 1797564064452
   }
@@ -5490,5 +5490,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564064452
+ "updatedAt": 1797564081222
 }
