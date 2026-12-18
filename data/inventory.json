@@ -1395,13 +1395,13 @@
    "id": "P099",
    "name": "BEV CLUB SODA CAN-DRY 12X355ML",
    "category": "BEVERAGE SUPPLIES",
-   "brand": "COCA-COLA",
+   "brand": "CANADA DRY",
    "format": "12X355ML",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 4,
+   "min": 12,
+   "max": 12,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -4378,7 +4378,7 @@
   },
   {
    "id": "P099",
-   "qty": 4,
+   "qty": 8,
    "auto": true,
    "added": 1797562557563
   },
@@ -5387,6 +5387,13 @@
  ],
  "log": [
   {
+   "t": 1797564753526,
+   "name": "BEV CLUB SODA CAN-DRY 12X355ML",
+   "change": 3,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797564702214,
    "name": "BEV COKE PL 2698 24X500ML",
    "change": 9,
@@ -5576,5 +5583,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564702216
+ "updatedAt": 1797564753528
 }
