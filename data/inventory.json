@@ -3375,11 +3375,12 @@
    "format": "2LT",
    "description": "",
    "unit": "Case",
-   "stock": 1,
+   "stock": 2,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": ""
+   "image": "",
+   "skipAuto": false
   },
   {
    "id": "P241",
@@ -5168,12 +5169,6 @@
    "added": 1797542939480
   },
   {
-   "id": "P240",
-   "qty": 4,
-   "auto": true,
-   "added": 1797542939480
-  },
-  {
    "id": "P241",
    "qty": 4,
    "auto": true,
@@ -5332,6 +5327,13 @@
  ],
  "log": [
   {
+   "t": 1797561801093,
+   "name": "PRVT MILK HOMO 2L",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
+  {
    "t": 1797561786751,
    "name": "COOKIE OREO GRINDED SMALL 24X454G",
    "change": -1,
@@ -5395,5 +5397,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797561786753
+ "updatedAt": 1797561801095
 }
