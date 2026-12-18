@@ -3669,12 +3669,12 @@
    "name": "PUFFS NEW DOME LIDS PLASTIC 16OZ 1M",
    "category": "BEVERAGE SUPPLIES",
    "brand": "",
-   "format": "",
+   "format": "1000",
    "description": "",
    "unit": "Each",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 50,
+   "min": 500,
+   "max": 1000,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -5322,7 +5322,7 @@
   },
   {
    "id": "P261",
-   "qty": 4,
+   "qty": 950,
    "auto": true,
    "added": 1797562557564
   },
@@ -5388,6 +5388,13 @@
   }
  ],
  "log": [
+  {
+   "t": 1797565175670,
+   "name": "PUFFS NEW DOME LIDS PLASTIC 16OZ 1M",
+   "change": 49,
+   "stock": 1,
+   "note": "Edited"
+  },
   {
    "t": 1797565158982,
    "name": "PUFFS PLASTIC CUPS 14-16OZ COLD 1M",
@@ -5662,5 +5669,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565158984
+ "updatedAt": 1797565175672
 }
