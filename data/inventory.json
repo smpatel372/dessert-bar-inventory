@@ -335,8 +335,8 @@
    "description": "",
    "unit": "Case",
    "stock": 1,
-   "min": 1,
-   "max": 5,
+   "min": 6,
+   "max": 8,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -3886,7 +3886,7 @@
   },
   {
    "id": "P023",
-   "qty": 4,
+   "qty": 7,
    "auto": true,
    "added": 1797542939480
   },
@@ -5404,5 +5404,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797562011298
+ "updatedAt": 1797562223059
 }
