@@ -376,9 +376,9 @@
    "format": "250UN",
    "description": "",
    "unit": "Each",
-   "stock": 1,
+   "stock": 0,
    "min": 1,
-   "max": 5,
+   "max": 2,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeC1BE2tz9XH_W0iKL-5rKNEkYwleE5d6BFGDTa_ulvg&s"
   },
@@ -3904,7 +3904,7 @@
   },
   {
    "id": "P026",
-   "qty": 4,
+   "qty": 2,
    "auto": true,
    "added": 1797542939480
   },
@@ -5327,6 +5327,13 @@
  ],
  "log": [
   {
+   "t": 1797562315174,
+   "name": "PUFFS TRAY BOAT 3LB 250UN",
+   "change": -1,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797561878897,
    "name": "PRVT MILK HOMO 2L",
    "change": 4,
@@ -5404,5 +5411,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797562223059
+ "updatedAt": 1797562315176
 }
