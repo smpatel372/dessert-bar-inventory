@@ -334,8 +334,8 @@
    "description": "",
    "unit": "Case",
    "stock": 1,
-   "min": 8,
-   "max": 10,
+   "min": 6,
+   "max": 8,
    "orderFor": "Sagar",
    "image": ""
   },
@@ -3904,7 +3904,7 @@
   },
   {
    "id": "P023",
-   "qty": 9,
+   "qty": 7,
    "auto": true,
    "added": 1797562557563
   },
@@ -5490,5 +5490,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564217929
+ "updatedAt": 1797564250742
 }
