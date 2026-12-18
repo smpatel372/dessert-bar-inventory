@@ -672,9 +672,9 @@
    "format": "10X1.1KG",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 7,
+   "min": 10,
+   "max": 15,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -4094,7 +4094,7 @@
   },
   {
    "id": "P047",
-   "qty": 4,
+   "qty": 8,
    "auto": true,
    "added": 1797562557563
   },
@@ -5421,6 +5421,13 @@
  ],
  "log": [
   {
+   "t": 1797616770981,
+   "name": "CHOC SMARTIES CRUSHED BULK 10X1.1K",
+   "change": 6,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797616635796,
    "name": "POPPING BOBBA STRAWBERRY 2X3.1K",
    "change": 1,
@@ -5820,5 +5827,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797616635798
+ "updatedAt": 1797616770983
 }
