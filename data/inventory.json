@@ -2588,9 +2588,9 @@
    "format": "12X250GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 4,
+   "min": 12,
+   "max": 12,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -4849,7 +4849,7 @@
   },
   {
    "id": "P184",
-   "qty": 4,
+   "qty": 8,
    "auto": true,
    "added": 1797562557564
   },
@@ -5336,6 +5336,13 @@
  ],
  "log": [
   {
+   "t": 1797563587096,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 12X250G",
+   "change": 3,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563569664,
    "name": "PUFFS WAFER ROLL BUENO 12X250G",
    "change": 3,
@@ -5413,5 +5420,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563569666
+ "updatedAt": 1797563587097
 }
