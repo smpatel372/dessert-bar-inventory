@@ -24,11 +24,12 @@
    "format": "250UN",
    "description": "",
    "unit": "Case",
-   "stock": 1,
+   "stock": 3,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": ""
+   "image": "",
+   "skipAuto": false
   },
   {
    "id": "P002",
@@ -3777,12 +3778,6 @@
  ],
  "cart": [
   {
-   "id": "P001",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557563
-  },
-  {
    "id": "P002",
    "qty": 4,
    "auto": true,
@@ -5357,6 +5352,20 @@
  ],
  "log": [
   {
+   "t": 1797564296203,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "change": 1,
+   "stock": 3,
+   "note": ""
+  },
+  {
+   "t": 1797564295981,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
+  {
    "t": 1797564064451,
    "name": "COFF ILLY GRAIN 2X3K",
    "change": -1,
@@ -5490,5 +5499,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564272529
+ "updatedAt": 1797564296205
 }
