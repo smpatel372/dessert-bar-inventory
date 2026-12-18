@@ -689,8 +689,8 @@
    "unit": "Piece",
    "price": 0,
    "stock": 6,
-   "min": 1,
-   "max": 6,
+   "min": 10,
+   "max": 15,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQndMX-Rs-iluq4Z2et6sGHC7qPj2y0EbaW3bwaztF83w&s",
    "skipAuto": false,
@@ -4742,6 +4742,13 @@
    "added": 1797542939480
   },
   {
+   "id": "P038",
+   "qty": 9,
+   "auto": true,
+   "edited": false,
+   "added": 1797628834803
+  },
+  {
    "id": "P039",
    "qty": 4,
    "auto": true,
@@ -6291,45 +6298,45 @@
  ],
  "log": [
   {
-   "t": 1797628717661,
    "name": "PUFFS BAGS PAPER HANDLE 250",
-   "change": -1,
-   "stock": 1,
    "note": "Took 1 out",
+   "by": "",
+   "t": 1797628717661,
+   "change": -1,
+   "stock": 1
+  },
+  {
+   "t": 1797628712972,
+   "stock": 1,
+   "name": "BAG PAPER WHITE 5LB WH105W 500",
+   "note": "Took 1 out",
+   "change": -1,
    "by": ""
   },
   {
-   "name": "BAG PAPER WHITE 5LB WH105W 500",
-   "change": -1,
-   "stock": 1,
-   "note": "Took 1 out",
-   "by": "",
-   "t": 1797628712972
-  },
-  {
-   "stock": 2,
-   "note": "Added 1",
-   "change": 1,
    "by": "",
    "t": 1797628709827,
-   "name": "BAG PAPER WHITE 5LB WH105W 500"
+   "stock": 2,
+   "name": "BAG PAPER WHITE 5LB WH105W 500",
+   "note": "Added 1",
+   "change": 1
   },
   {
-   "t": 1797628704202,
-   "note": "Took 1 out",
-   "by": "",
    "stock": 2,
+   "by": "",
+   "t": 1797628704202,
    "name": "PUFFS BAGS PAPER HANDLE 250",
+   "note": "Took 1 out",
    "change": -1
   },
   {
-   "change": 1,
    "t": 1797628699461,
-   "name": "PUFFS BAGS PAPER HANDLE 250",
    "stock": 3,
-   "by": "",
-   "note": "Added 1"
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "note": "Added 1",
+   "change": 1,
+   "by": ""
   }
  ],
- "updatedAt": 1797628830645
+ "updatedAt": 1797628862712
 }
