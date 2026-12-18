@@ -1986,11 +1986,12 @@
    "format": "12X907GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
-   "image": ""
+   "stock": 4,
+   "min": 2,
+   "max": 4,
+   "orderFor": "Sagar",
+   "image": "",
+   "skipAuto": false
   },
   {
    "id": "P142",
@@ -4604,12 +4605,6 @@
    "added": 1797562557563
   },
   {
-   "id": "P141",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557563
-  },
-  {
    "id": "P142",
    "qty": 4,
    "auto": true,
@@ -5356,6 +5351,13 @@
  ],
  "log": [
   {
+   "t": 1797564039024,
+   "name": "BEV CHOC-HOT PREMIUM 12X907G",
+   "change": 3,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563812495,
    "name": "PUFFS HAZELNUT-CHOCO SPREAD 12X340G",
    "change": 3,
@@ -5475,5 +5477,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563830268
+ "updatedAt": 1797564039027
 }
