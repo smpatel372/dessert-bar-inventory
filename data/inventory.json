@@ -2574,10 +2574,10 @@
    "format": "12X360GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 3,
+   "min": 12,
+   "max": 12,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4843,7 +4843,7 @@
   },
   {
    "id": "P183",
-   "qty": 4,
+   "qty": 9,
    "auto": true,
    "added": 1797562557564
   },
@@ -5336,6 +5336,13 @@
  ],
  "log": [
   {
+   "t": 1797563674627,
+   "name": "PUFFS SPREAD PISTACHIO 12X360G",
+   "change": 2,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563662823,
    "name": "PUFFS SPREAD DUBAI CHOC 12X360G",
    "change": 2,
@@ -5434,5 +5441,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563662824
+ "updatedAt": 1797563674630
 }
