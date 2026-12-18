@@ -912,7 +912,7 @@
    "unit": "Each",
    "stock": 2,
    "min": 2,
-   "max": 5,
+   "max": 3,
    "orderFor": "Sagar",
    "image": ""
   },
@@ -4196,7 +4196,7 @@
   },
   {
    "id": "P064",
-   "qty": 3,
+   "qty": 1,
    "auto": true,
    "added": 1797562557563
   },
@@ -5855,5 +5855,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797617102841
+ "updatedAt": 1797617126840
 }
