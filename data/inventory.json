@@ -2254,10 +2254,10 @@
    "format": "6X330ML",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 4,
+   "min": 6,
+   "max": 12,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4738,7 +4738,7 @@
   },
   {
    "id": "P160",
-   "qty": 4,
+   "qty": 8,
    "auto": true,
    "added": 1797562557564
   },
@@ -5387,6 +5387,13 @@
  ],
  "log": [
   {
+   "t": 1797564655595,
+   "name": "BEV LOUX LEMON 2827 6X330ML",
+   "change": 3,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797564544362,
    "name": "PAPER BAG BROWN 8.45*6.5*14.25 INCH",
    "change": 0,
@@ -5562,5 +5569,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564640798
+ "updatedAt": 1797564655598
 }
