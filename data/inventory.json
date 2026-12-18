@@ -2044,11 +2044,12 @@
    "format": "500UN",
    "description": "",
    "unit": "Each",
-   "stock": 1,
+   "stock": 2,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwBV_rrJ9Xw93JWry8IeBPYRUJQ3Q-BvvHx2HO2suGQ&s"
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwBV_rrJ9Xw93JWry8IeBPYRUJQ3Q-BvvHx2HO2suGQ&s",
+   "skipAuto": false
   },
   {
    "id": "P146",
@@ -2062,7 +2063,8 @@
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwBV_rrJ9Xw93JWry8IeBPYRUJQ3Q-BvvHx2HO2suGQ&s"
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwBV_rrJ9Xw93JWry8IeBPYRUJQ3Q-BvvHx2HO2suGQ&s",
+   "skipAuto": false
   },
   {
    "id": "P147",
@@ -4647,18 +4649,6 @@
    "added": 1797562557563
   },
   {
-   "id": "P145",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557563
-  },
-  {
-   "id": "P146",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557563
-  },
-  {
    "id": "P147",
    "qty": 4,
    "auto": true,
@@ -5383,9 +5373,64 @@
    "qty": 500,
    "auto": true,
    "added": 1797564544364
+  },
+  {
+   "id": "P146",
+   "qty": 4,
+   "auto": true,
+   "added": 1797564875073
   }
  ],
  "log": [
+  {
+   "t": 1797564878071,
+   "name": "PUFFS CUP 12OZ TORNADO&HOT&COLD 500",
+   "change": -1,
+   "stock": 2,
+   "note": ""
+  },
+  {
+   "t": 1797564877053,
+   "name": "PUFFS CUP 12OZ TORNADO&HOT&COLD 500",
+   "change": 1,
+   "stock": 3,
+   "note": ""
+  },
+  {
+   "t": 1797564876359,
+   "name": "PUFFS CUP 12OZ TORNADO&HOT&COLD 500",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
+  {
+   "t": 1797564875072,
+   "name": "PUFFS CUP 14-16OZ HOT AND COLD 500",
+   "change": -1,
+   "stock": 1,
+   "note": ""
+  },
+  {
+   "t": 1797564874787,
+   "name": "PUFFS CUP 14-16OZ HOT AND COLD 500",
+   "change": -1,
+   "stock": 2,
+   "note": ""
+  },
+  {
+   "t": 1797564873215,
+   "name": "PUFFS CUP 14-16OZ HOT AND COLD 500",
+   "change": 1,
+   "stock": 3,
+   "note": ""
+  },
+  {
+   "t": 1797564872987,
+   "name": "PUFFS CUP 14-16OZ HOT AND COLD 500",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
   {
    "t": 1797564753526,
    "name": "BEV CLUB SODA CAN-DRY 12X355ML",
@@ -5583,5 +5628,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564753528
+ "updatedAt": 1797564878073
 }
