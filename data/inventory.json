@@ -910,10 +910,10 @@
    "format": "5KG",
    "description": "",
    "unit": "Each",
-   "stock": 1,
-   "min": 1,
+   "stock": 2,
+   "min": 2,
    "max": 5,
-   "orderFor": "Niraj",
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4196,7 +4196,7 @@
   },
   {
    "id": "P064",
-   "qty": 4,
+   "qty": 3,
    "auto": true,
    "added": 1797562557563
   },
@@ -5421,6 +5421,13 @@
  ],
  "log": [
   {
+   "t": 1797617065722,
+   "name": "PUFFS COULIS MASCARPONE 5KG",
+   "change": 1,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797616935108,
    "name": "KATAIFI DRY ROASTED 10LB",
    "change": -1,
@@ -5841,5 +5848,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797617002704
+ "updatedAt": 1797617065724
 }
