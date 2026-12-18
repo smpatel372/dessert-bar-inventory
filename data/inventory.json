@@ -896,9 +896,9 @@
    "format": "5KG",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 2,
+   "min": 2,
+   "max": 3,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -4190,7 +4190,7 @@
   },
   {
    "id": "P063",
-   "qty": 4,
+   "qty": 1,
    "auto": true,
    "added": 1797562557563
   },
@@ -5421,6 +5421,13 @@
  ],
  "log": [
   {
+   "t": 1797617094191,
+   "name": "PUFFS COULIS TIRAMISU 5KG",
+   "change": 1,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797617065722,
    "name": "PUFFS COULIS MASCARPONE 5KG",
    "change": 1,
@@ -5848,5 +5855,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797617065724
+ "updatedAt": 1797617094192
 }
