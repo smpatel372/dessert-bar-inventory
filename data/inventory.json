@@ -526,14 +526,14 @@
    "id": "P037",
    "name": "PUFFS FLOUR 20K",
    "category": "PUFFS INGREDIENTS",
-   "brand": "ADM",
+   "brand": "MR PUFFS",
    "format": "20KG",
    "description": "",
    "unit": "Bag",
    "stock": 10,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "min": 30,
+   "max": 45,
+   "orderFor": "Sagar",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeXSknAug-qrF1JeFvc9wwCVuJdU6XTBZrW87AUW1yiw&s=10",
    "skipAuto": false
   },
@@ -5410,6 +5410,12 @@
    "qty": 2000,
    "auto": true,
    "added": 1797565869064
+  },
+  {
+   "id": "P037",
+   "qty": 35,
+   "auto": true,
+   "added": 1797616578536
   }
  ],
  "log": [
@@ -5806,5 +5812,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797616497470
+ "updatedAt": 1797616578537
 }
