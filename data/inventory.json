@@ -1315,9 +1315,9 @@
    "format": "8X300UN",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 200,
+   "min": 500,
+   "max": 3000,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -4345,7 +4345,7 @@
   },
   {
    "id": "P093",
-   "qty": 4,
+   "qty": 2800,
    "auto": true,
    "added": 1797562557563
   },
@@ -5384,6 +5384,13 @@
  ],
  "log": [
   {
+   "t": 1797565809571,
+   "name": "STRAW 12\" M/SHAKE WRP SUGRCNE 8X300",
+   "change": 199,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797565407717,
    "name": "STICKS COFFE STIR WOOD 7\" 1M",
    "change": 699,
@@ -5692,5 +5699,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565650278
+ "updatedAt": 1797565809574
 }
