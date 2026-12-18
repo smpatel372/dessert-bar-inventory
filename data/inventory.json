@@ -530,11 +530,12 @@
    "format": "20KG",
    "description": "",
    "unit": "Bag",
-   "stock": 1,
+   "stock": 10,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeXSknAug-qrF1JeFvc9wwCVuJdU6XTBZrW87AUW1yiw&s=10"
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeXSknAug-qrF1JeFvc9wwCVuJdU6XTBZrW87AUW1yiw&s=10",
+   "skipAuto": false
   },
   {
    "id": "P038",
@@ -4043,12 +4044,6 @@
    "added": 1797562557563
   },
   {
-   "id": "P037",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557563
-  },
-  {
    "id": "P039",
    "qty": 300,
    "auto": true,
@@ -5419,6 +5414,69 @@
  ],
  "log": [
   {
+   "t": 1797616497469,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 10,
+   "note": ""
+  },
+  {
+   "t": 1797616496308,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 9,
+   "note": ""
+  },
+  {
+   "t": 1797616495599,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 8,
+   "note": ""
+  },
+  {
+   "t": 1797616495028,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 7,
+   "note": ""
+  },
+  {
+   "t": 1797616494804,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 6,
+   "note": ""
+  },
+  {
+   "t": 1797616494622,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 5,
+   "note": ""
+  },
+  {
+   "t": 1797616494411,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 4,
+   "note": ""
+  },
+  {
+   "t": 1797616494235,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 3,
+   "note": ""
+  },
+  {
+   "t": 1797616494074,
+   "name": "PUFFS FLOUR 20K",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
+  {
    "t": 1797565905829,
    "name": "STRAW 9\" 2000 UNIT",
    "change": 600,
@@ -5748,5 +5806,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565905830
+ "updatedAt": 1797616497470
 }
