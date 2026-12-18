@@ -3820,6 +3820,21 @@
    "max": 3000,
    "orderFor": "Niraj",
    "image": ""
+  },
+  {
+   "id": "Pmxsgbtt1bpm",
+   "name": "STRAW 9\" 2000 UNIT",
+   "category": "PACKAGING&SUPPLIES",
+   "description": "",
+   "brand": "",
+   "format": "2000 UN",
+   "unit": "Case",
+   "stock": 600,
+   "min": 500,
+   "max": 2000,
+   "orderFor": "Niraj",
+   "image": "",
+   "skipAuto": false
   }
  ],
  "cart": [
@@ -5404,6 +5419,13 @@
  ],
  "log": [
   {
+   "t": 1797565905829,
+   "name": "STRAW 9\" 2000 UNIT",
+   "change": 600,
+   "stock": 600,
+   "note": "New product"
+  },
+  {
    "t": 1797565869063,
    "name": "STRAW 8\" 3000 UNIT",
    "change": 1000,
@@ -5726,5 +5748,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565869064
+ "updatedAt": 1797565905830
 }
