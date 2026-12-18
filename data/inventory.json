@@ -3311,14 +3311,14 @@
   },
   {
    "id": "P236",
-   "name": "PRVT ICE CREAM MIX VAN 229075 9X2L",
+   "name": "ICE CREAM 10L",
    "category": "DAIRY",
    "brand": "NATREL",
    "format": "9X2LT",
    "description": "",
    "unit": "Case",
    "stock": 3,
-   "min": 1,
+   "min": 2,
    "max": 5,
    "orderFor": "Niraj",
    "image": "",
@@ -5359,5 +5359,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797561607337
+ "updatedAt": 1797561682796
 }
