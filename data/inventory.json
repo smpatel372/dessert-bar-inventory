@@ -546,8 +546,8 @@
    "description": "",
    "unit": "Piece",
    "stock": 6,
-   "min": 1,
-   "max": 6,
+   "min": 10,
+   "max": 15,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQndMX-Rs-iluq4Z2et6sGHC7qPj2y0EbaW3bwaztF83w&s",
    "skipAuto": false
@@ -5416,6 +5416,12 @@
    "qty": 35,
    "auto": true,
    "added": 1797616578536
+  },
+  {
+   "id": "P038",
+   "qty": 9,
+   "auto": true,
+   "added": 1797616602813
   }
  ],
  "log": [
@@ -5812,5 +5818,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797616578537
+ "updatedAt": 1797616602814
 }
