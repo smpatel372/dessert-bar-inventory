@@ -571,11 +571,11 @@
    "category": "PUFFS INGREDIENTS",
    "brand": "LANTIC",
    "format": "20KG",
-   "description": "",
+   "description": "Sugar Powder",
    "unit": "Each",
    "stock": 1,
    "min": 1,
-   "max": 5,
+   "max": 2,
    "orderFor": "Niraj",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQvJvoLcm_5TccHcbRvOgXSWc1zX2A0SdPoiEAU5e4A&s"
   },
@@ -3317,11 +3317,12 @@
    "format": "9X2LT",
    "description": "",
    "unit": "Case",
-   "stock": 1,
+   "stock": 3,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
-   "image": ""
+   "image": "",
+   "skipAuto": false
   },
   {
    "id": "P237",
@@ -3979,7 +3980,7 @@
   },
   {
    "id": "P040",
-   "qty": 4,
+   "qty": 1,
    "auto": true,
    "added": 1797542939480
   },
@@ -5154,12 +5155,6 @@
    "added": 1797542939480
   },
   {
-   "id": "P236",
-   "qty": 4,
-   "auto": true,
-   "added": 1797542939480
-  },
-  {
    "id": "P237",
    "qty": 4,
    "auto": true,
@@ -5336,6 +5331,20 @@
  ],
  "log": [
   {
+   "t": 1797561607336,
+   "name": "PRVT ICE CREAM MIX VAN 229075 9X2L",
+   "change": 1,
+   "stock": 3,
+   "note": ""
+  },
+  {
+   "t": 1797561607120,
+   "name": "PRVT ICE CREAM MIX VAN 229075 9X2L",
+   "change": 1,
+   "stock": 2,
+   "note": ""
+  },
+  {
    "t": 1797543353237,
    "name": "JCE LEMON MYLOS 12X1L",
    "change": -1,
@@ -5350,5 +5359,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797543353238
+ "updatedAt": 1797561607337
 }
