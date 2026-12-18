@@ -756,10 +756,10 @@
    "format": "10LB",
    "description": "",
    "unit": "Each",
-   "stock": 1,
+   "stock": 0,
    "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "max": 1,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4130,7 +4130,7 @@
   },
   {
    "id": "P053",
-   "qty": 4,
+   "qty": 1,
    "auto": true,
    "added": 1797562557563
   },
@@ -5421,6 +5421,13 @@
  ],
  "log": [
   {
+   "t": 1797616935108,
+   "name": "KATAIFI DRY ROASTED 10LB",
+   "change": -1,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797616823769,
    "name": "CHOC SKOR CRSHD BULK 00412 6X2.7K",
    "change": 3,
@@ -5834,5 +5841,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797616823771
+ "updatedAt": 1797616935109
 }
