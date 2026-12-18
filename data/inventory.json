@@ -3569,9 +3569,9 @@
    "format": "6X4.5LB",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
+   "stock": 3,
+   "min": 6,
+   "max": 6,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -5262,7 +5262,7 @@
   },
   {
    "id": "P254",
-   "qty": 4,
+   "qty": 3,
    "auto": true,
    "added": 1797562557564
   },
@@ -5341,6 +5341,13 @@
  ],
  "log": [
   {
+   "t": 1797563176845,
+   "name": "FRIES TATERCHEF 3/8 COAT 6X4.5LB",
+   "change": 2,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563141533,
    "name": "FRIES POTATO POMPOMS 3135 6X5LB",
    "change": 2,
@@ -5355,5 +5362,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563141534
+ "updatedAt": 1797563176847
 }
