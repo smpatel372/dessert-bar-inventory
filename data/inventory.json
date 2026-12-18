@@ -322,7 +322,7 @@
    "stock": 1,
    "min": 10,
    "max": 15,
-   "orderFor": "Niraj",
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -5399,5 +5399,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563480882
+ "updatedAt": 1797563486710
 }
