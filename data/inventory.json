@@ -3457,7 +3457,7 @@
    "format": "2X3KG",
    "description": "",
    "unit": "Can",
-   "stock": 2,
+   "stock": 1,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
@@ -5347,9 +5347,22 @@
    "qty": 9,
    "auto": true,
    "added": 1797563812496
+  },
+  {
+   "id": "P246",
+   "qty": 4,
+   "auto": true,
+   "added": 1797564064452
   }
  ],
  "log": [
+  {
+   "t": 1797564064451,
+   "name": "COFF ILLY GRAIN 2X3K",
+   "change": -1,
+   "stock": 1,
+   "note": ""
+  },
   {
    "t": 1797564039024,
    "name": "BEV CHOC-HOT PREMIUM 12X907G",
@@ -5477,5 +5490,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564039027
+ "updatedAt": 1797564064452
 }
