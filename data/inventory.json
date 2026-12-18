@@ -2269,9 +2269,9 @@
    "description": "",
    "unit": "Case",
    "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "min": 6,
+   "max": 12,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4744,7 +4744,7 @@
   },
   {
    "id": "P161",
-   "qty": 4,
+   "qty": 11,
    "auto": true,
    "added": 1797562557564
   },
@@ -5562,5 +5562,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564544364
+ "updatedAt": 1797564640798
 }
