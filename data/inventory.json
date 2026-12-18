@@ -3556,8 +3556,8 @@
    "description": "",
    "unit": "Case",
    "stock": 4,
-   "min": 1,
-   "max": 5,
+   "min": 2,
+   "max": 4,
    "orderFor": "Niraj",
    "image": "",
    "skipAuto": false
@@ -5392,5 +5392,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563291495
+ "updatedAt": 1797563310991
 }
