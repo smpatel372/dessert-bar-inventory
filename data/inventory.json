@@ -3369,15 +3369,15 @@
   },
   {
    "id": "P240",
-   "name": "PRVT MILK HOMO 2L",
+   "name": "MILK HOMO 4L",
    "category": "DAIRY",
    "brand": "NATREL",
    "format": "2LT",
    "description": "",
    "unit": "Case",
-   "stock": 2,
-   "min": 1,
-   "max": 5,
+   "stock": 6,
+   "min": 4,
+   "max": 4,
    "orderFor": "Niraj",
    "image": "",
    "skipAuto": false
@@ -5327,6 +5327,13 @@
  ],
  "log": [
   {
+   "t": 1797561878897,
+   "name": "PRVT MILK HOMO 2L",
+   "change": 4,
+   "stock": 2,
+   "note": "Edited"
+  },
+  {
    "t": 1797561801093,
    "name": "PRVT MILK HOMO 2L",
    "change": 1,
@@ -5397,5 +5404,5 @@
    "note": ""
   }
  ],
- "updatedAt": 1797561801095
+ "updatedAt": 1797561878899
 }
