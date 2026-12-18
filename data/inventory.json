@@ -3572,7 +3572,7 @@
    "unit": "Case",
    "stock": 5,
    "min": 6,
-   "max": 6,
+   "max": 8,
    "orderFor": "Niraj",
    "image": ""
   },
@@ -5257,7 +5257,7 @@
   },
   {
    "id": "P254",
-   "qty": 1,
+   "qty": 3,
    "auto": true,
    "added": 1797562557564
   },
@@ -5399,5 +5399,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563392020
+ "updatedAt": 1797563439173
 }
