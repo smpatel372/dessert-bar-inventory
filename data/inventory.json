@@ -3758,6 +3758,20 @@
    "orderFor": "Niraj",
    "image": "",
    "skipAuto": false
+  },
+  {
+   "id": "Pmxsf2ykvnky",
+   "name": "PUFFS HAZELNUT-CHOCO SPREAD 12X340G",
+   "category": "PACKAGING&SUPPLIES",
+   "description": "",
+   "brand": "",
+   "format": "",
+   "unit": "Case",
+   "stock": 3,
+   "min": 12,
+   "max": 12,
+   "orderFor": "Sagar",
+   "image": ""
   }
  ],
  "cart": [
@@ -5332,9 +5346,22 @@
    "qty": 4,
    "auto": true,
    "added": 1797562557564
+  },
+  {
+   "id": "Pmxsf2ykvnky",
+   "qty": 9,
+   "auto": true,
+   "added": 1797563812496
   }
  ],
  "log": [
+  {
+   "t": 1797563812495,
+   "name": "PUFFS HAZELNUT-CHOCO SPREAD 12X340G",
+   "change": 3,
+   "stock": 3,
+   "note": "New product"
+  },
   {
    "t": 1797563685464,
    "name": "PUFFS COOKIES&CREAM SPREAD 12X340G",
@@ -5448,5 +5475,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563685466
+ "updatedAt": 1797563812496
 }
