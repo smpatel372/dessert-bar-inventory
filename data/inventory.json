@@ -3774,6 +3774,21 @@
    "max": 12,
    "orderFor": "Sagar",
    "image": ""
+  },
+  {
+   "id": "Pmxsffpsupw1",
+   "name": "PAPER BAG BROWN",
+   "category": "PACKAGING&SUPPLIES",
+   "description": "",
+   "brand": "DD65",
+   "format": "12*7*17 INCH",
+   "unit": "Case",
+   "stock": 550,
+   "min": 400,
+   "max": 600,
+   "orderFor": "Niraj",
+   "image": "",
+   "skipAuto": false
   }
  ],
  "cart": [
@@ -5352,6 +5367,13 @@
  ],
  "log": [
   {
+   "t": 1797564407646,
+   "name": "PAPER BAG BROWN",
+   "change": 550,
+   "stock": 550,
+   "note": "New product"
+  },
+  {
    "t": 1797564310680,
    "name": "PUFFS BAGS PAPER HANDLE 250",
    "change": -1,
@@ -5513,5 +5535,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564310681
+ "updatedAt": 1797564407647
 }
