@@ -24,7 +24,7 @@
    "format": "250UN",
    "description": "",
    "unit": "Case",
-   "stock": 3,
+   "stock": 1,
    "min": 0,
    "max": 0,
    "orderFor": "Niraj",
@@ -5352,6 +5352,20 @@
  ],
  "log": [
   {
+   "t": 1797564310680,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "change": -1,
+   "stock": 1,
+   "note": ""
+  },
+  {
+   "t": 1797564310294,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "change": -1,
+   "stock": 2,
+   "note": ""
+  },
+  {
    "t": 1797564296203,
    "name": "PUFFS BAGS PAPER HANDLE 250",
    "change": 1,
@@ -5499,5 +5513,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564307124
+ "updatedAt": 1797564310681
 }
