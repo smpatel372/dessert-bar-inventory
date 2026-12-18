@@ -3569,7 +3569,7 @@
    "format": "6X4.5LB",
    "description": "",
    "unit": "Case",
-   "stock": 3,
+   "stock": 5,
    "min": 6,
    "max": 6,
    "orderFor": "Niraj",
@@ -5262,7 +5262,7 @@
   },
   {
    "id": "P254",
-   "qty": 3,
+   "qty": 1,
    "auto": true,
    "added": 1797562557564
   },
@@ -5341,6 +5341,20 @@
  ],
  "log": [
   {
+   "t": 1797563233168,
+   "name": "FRIES TATERCHEF 3/8 COAT 6X4.5LB",
+   "change": 1,
+   "stock": 5,
+   "note": ""
+  },
+  {
+   "t": 1797563232946,
+   "name": "FRIES TATERCHEF 3/8 COAT 6X4.5LB",
+   "change": 1,
+   "stock": 4,
+   "note": ""
+  },
+  {
    "t": 1797563176845,
    "name": "FRIES TATERCHEF 3/8 COAT 6X4.5LB",
    "change": 2,
@@ -5362,5 +5376,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563176847
+ "updatedAt": 1797563233169
 }
