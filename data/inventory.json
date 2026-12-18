@@ -2518,10 +2518,10 @@
    "format": "12X360GM",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 2,
+   "min": 12,
+   "max": 12,
+   "orderFor": "Sagar",
    "image": ""
   },
   {
@@ -4819,7 +4819,7 @@
   },
   {
    "id": "P179",
-   "qty": 4,
+   "qty": 10,
    "auto": true,
    "added": 1797562557564
   },
@@ -5336,6 +5336,13 @@
  ],
  "log": [
   {
+   "t": 1797563639528,
+   "name": "PUFFS BUENO SPREAD 12X360G",
+   "change": 1,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797563587096,
    "name": "PUFFS WAFER ROLLS HAZELNUT 12X250G",
    "change": 3,
@@ -5420,5 +5427,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563599366
+ "updatedAt": 1797563639530
 }
