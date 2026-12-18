@@ -3555,7 +3555,7 @@
    "format": "50X80GM",
    "description": "",
    "unit": "Case",
-   "stock": 4,
+   "stock": 5,
    "min": 4,
    "max": 4,
    "orderFor": "Niraj",
@@ -5332,15 +5332,16 @@
    "qty": 4,
    "auto": true,
    "added": 1797562557564
-  },
-  {
-   "id": "P253",
-   "qty": 1,
-   "auto": true,
-   "added": 1797563316624
   }
  ],
  "log": [
+  {
+   "t": 1797563371691,
+   "name": "CHEESE CURDS KGL SML FRSH 50X80G",
+   "change": 1,
+   "stock": 5,
+   "note": ""
+  },
   {
    "t": 1797563291494,
    "name": "CHEESE CURDS KGL SML FRSH 50X80G",
@@ -5398,5 +5399,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797563361560
+ "updatedAt": 1797563371693
 }
