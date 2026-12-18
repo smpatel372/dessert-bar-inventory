@@ -1483,11 +1483,12 @@
    "format": "1000UN",
    "description": "",
    "unit": "Case",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
-   "image": ""
+   "stock": 700,
+   "min": 500,
+   "max": 1000,
+   "orderFor": "Sagar",
+   "image": "",
+   "skipAuto": false
   },
   {
    "id": "P106",
@@ -4415,12 +4416,6 @@
    "added": 1797562557563
   },
   {
-   "id": "P105",
-   "qty": 4,
-   "auto": true,
-   "added": 1797562557563
-  },
-  {
    "id": "P106",
    "qty": 4,
    "auto": true,
@@ -5389,6 +5384,13 @@
  ],
  "log": [
   {
+   "t": 1797565407717,
+   "name": "STICKS COFFE STIR WOOD 7\" 1M",
+   "change": 699,
+   "stock": 1,
+   "note": "Edited"
+  },
+  {
    "t": 1797565290465,
    "name": "PUFFS FORK WOODEN CHIP 1M",
    "change": 49,
@@ -5690,5 +5692,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797565290468
+ "updatedAt": 1797565407719
 }
