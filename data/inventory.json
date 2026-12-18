@@ -25,7 +25,7 @@
    "format": "250UN",
    "unit": "Case",
    "price": 25,
-   "stock": 2,
+   "stock": 1,
    "min": 1,
    "max": 5,
    "orderFor": "Niraj",
@@ -3553,40 +3553,6 @@
    "order": 199
   },
   {
-   "id": "P201",
-   "name": "TOILET PAP 2PL METRO 48X500S",
-   "category": "HYGIENE & SALUBIRTY",
-   "description": "",
-   "brand": "METRO",
-   "format": "48X500'",
-   "unit": "Case",
-   "price": 0,
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
-   "image": "",
-   "skipAuto": false,
-   "order": 200
-  },
-  {
-   "id": "P202",
-   "name": "PAPER TOILET JRT COR 3.3 2 PLY 8RL",
-   "category": "HYGIENE & SALUBIRTY",
-   "description": "",
-   "brand": "RALIK",
-   "format": "8RL",
-   "unit": "Case",
-   "price": 0,
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
-   "image": "",
-   "skipAuto": false,
-   "order": 201
-  },
-  {
    "id": "P203",
    "name": "CLEANER FLOOR NEUTRL 4470036 4X4L",
    "category": "HYGIENE & SALUBIRTY",
@@ -3789,23 +3755,6 @@
    "image": "",
    "skipAuto": false,
    "order": 213
-  },
-  {
-   "id": "P215",
-   "name": "TOILET PAPER 2PL TORK T2 12RL",
-   "category": "HYGIENE & SALUBIRTY",
-   "description": "",
-   "brand": "SERVICE LA",
-   "format": "12RL",
-   "unit": "Case",
-   "price": 0,
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
-   "image": "",
-   "skipAuto": false,
-   "order": 214
   },
   {
    "id": "P216",
@@ -4129,23 +4078,6 @@
    "image": "",
    "skipAuto": false,
    "order": 233
-  },
-  {
-   "id": "P235",
-   "name": "OIL SPRAY PAN COAT NO STICK 6X396G",
-   "category": "BAKE GOODS &OTHERS(FROZEN)",
-   "description": "",
-   "brand": "DAWN",
-   "format": "6X396G",
-   "unit": "Case",
-   "price": 0,
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
-   "image": "",
-   "skipAuto": false,
-   "order": 234
   },
   {
    "id": "P236",
@@ -4558,11 +4490,18 @@
  ],
  "cart": [
   {
+   "id": "P001",
+   "qty": 4,
+   "auto": true,
+   "edited": false,
+   "added": 1797628717662
+  },
+  {
    "id": "P002",
    "qty": 4,
    "auto": true,
    "edited": false,
-   "added": 1797542939480
+   "added": 1797628712973
   },
   {
    "id": "P004",
@@ -5937,20 +5876,6 @@
    "added": 1797542939480
   },
   {
-   "id": "P201",
-   "qty": 4,
-   "auto": true,
-   "edited": false,
-   "added": 1797542939480
-  },
-  {
-   "id": "P202",
-   "qty": 4,
-   "auto": true,
-   "edited": false,
-   "added": 1797542939480
-  },
-  {
    "id": "P203",
    "qty": 4,
    "auto": true,
@@ -6029,13 +5954,6 @@
   },
   {
    "id": "P214",
-   "qty": 4,
-   "auto": true,
-   "edited": false,
-   "added": 1797542939480
-  },
-  {
-   "id": "P215",
    "qty": 4,
    "auto": true,
    "edited": false,
@@ -6169,13 +6087,6 @@
   },
   {
    "id": "P234",
-   "qty": 4,
-   "auto": true,
-   "edited": false,
-   "added": 1797542939480
-  },
-  {
-   "id": "P235",
    "qty": 4,
    "auto": true,
    "edited": false,
@@ -6378,6 +6289,47 @@
    "added": 1797542939480
   }
  ],
- "log": [],
- "updatedAt": 1797628681540
+ "log": [
+  {
+   "t": 1797628717661,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "change": -1,
+   "stock": 1,
+   "note": "Took 1 out",
+   "by": ""
+  },
+  {
+   "name": "BAG PAPER WHITE 5LB WH105W 500",
+   "change": -1,
+   "stock": 1,
+   "note": "Took 1 out",
+   "by": "",
+   "t": 1797628712972
+  },
+  {
+   "stock": 2,
+   "note": "Added 1",
+   "change": 1,
+   "by": "",
+   "t": 1797628709827,
+   "name": "BAG PAPER WHITE 5LB WH105W 500"
+  },
+  {
+   "t": 1797628704202,
+   "note": "Took 1 out",
+   "by": "",
+   "stock": 2,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "change": -1
+  },
+  {
+   "change": 1,
+   "t": 1797628699461,
+   "name": "PUFFS BAGS PAPER HANDLE 250",
+   "stock": 3,
+   "by": "",
+   "note": "Added 1"
+  }
+ ],
+ "updatedAt": 1797628830645
 }
