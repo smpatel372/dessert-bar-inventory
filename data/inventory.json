@@ -2059,10 +2059,10 @@
    "format": "500UN",
    "description": "",
    "unit": "Each",
-   "stock": 1,
-   "min": 1,
-   "max": 5,
-   "orderFor": "Niraj",
+   "stock": 40,
+   "min": 500,
+   "max": 1000,
+   "orderFor": "Sagar",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwBV_rrJ9Xw93JWry8IeBPYRUJQ3Q-BvvHx2HO2suGQ&s",
    "skipAuto": false
   },
@@ -5376,12 +5376,19 @@
   },
   {
    "id": "P146",
-   "qty": 4,
+   "qty": 960,
    "auto": true,
    "added": 1797564875073
   }
  ],
  "log": [
+  {
+   "t": 1797564916533,
+   "name": "PUFFS CUP 14-16OZ HOT AND COLD 500",
+   "change": 39,
+   "stock": 1,
+   "note": "Edited"
+  },
   {
    "t": 1797564878071,
    "name": "PUFFS CUP 12OZ TORNADO&HOT&COLD 500",
@@ -5628,5 +5635,5 @@
    "note": "Edited"
   }
  ],
- "updatedAt": 1797564878073
+ "updatedAt": 1797564916536
 }
