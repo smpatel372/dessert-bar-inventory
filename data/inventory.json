@@ -434,8 +434,8 @@
    "unit": "Each",
    "price": 0.14456,
    "stock": 150,
-   "min": 250,
-   "max": 500,
+   "min": 50,
+   "max": 250,
    "orderFor": "Sagar",
    "image": "",
    "skipAuto": false,
@@ -790,7 +790,7 @@
    "format": "12X1LT",
    "unit": "Each",
    "price": 2.9066666666666667,
-   "stock": 1,
+   "stock": 0,
    "min": 12,
    "max": 24,
    "orderFor": "Sagar",
@@ -994,7 +994,7 @@
    "format": "4X907GM",
    "unit": "Each",
    "price": 23.495,
-   "stock": 1,
+   "stock": 0,
    "min": 4,
    "max": 8,
    "orderFor": "Sagar",
@@ -1334,7 +1334,7 @@
    "format": "5X1LT",
    "unit": "Each",
    "price": 10.048,
-   "stock": 3,
+   "stock": 2,
    "min": 10,
    "max": 15,
    "orderFor": "Sagar",
@@ -4531,8 +4531,8 @@
    "unit": "Each",
    "price": 167.65,
    "stock": 2,
-   "min": 2,
-   "max": 4,
+   "min": 1,
+   "max": 2,
    "orderFor": "Sagar",
    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY3DdlSRN1UDsfHhFAeVkNqdSGxoGcrgI6TREirgWFew&s",
    "skipAuto": false,
@@ -4853,7 +4853,7 @@
   },
   {
    "id": "Pmxzcgez89a53",
-   "qty": 23,
+   "qty": 24,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4867,7 +4867,7 @@
   },
   {
    "id": "Pmxzcgez8b6vm",
-   "qty": 12,
+   "qty": 13,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4881,7 +4881,7 @@
   },
   {
    "id": "Pmxzcgez8d7w3",
-   "qty": 7,
+   "qty": 8,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4896,13 +4896,6 @@
   {
    "id": "Pmxzcgez8euuz",
    "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8fzm2",
-   "qty": 350,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5370,13 +5363,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgezfq3vw",
-   "qty": 2,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgezg4ozn",
    "qty": 500,
    "auto": true,
@@ -5413,6 +5399,30 @@
   }
  ],
  "log": [
+  {
+   "note": "Took 1 out",
+   "stock": 0,
+   "by": "",
+   "change": -1,
+   "name": "JCE LEMON MYLOS 1L",
+   "t": 1798058074075
+  },
+  {
+   "by": "",
+   "change": -1,
+   "t": 1798058019091,
+   "note": "Took 1 out",
+   "name": "CHOC KIT KAT CRUSHED 907G",
+   "stock": 0
+  },
+  {
+   "note": "Edited",
+   "t": 1798039848670,
+   "stock": 3,
+   "name": "PUFFS SALTED CARAMEL 3499051 1L",
+   "by": "",
+   "change": -1
+  },
   {
    "t": 1797877148160,
    "note": "Excel update",
@@ -5462,5 +5472,5 @@
    "note": "Added 1"
   }
  ],
- "updatedAt": 1797983616934
+ "updatedAt": 1798151508364
 }
