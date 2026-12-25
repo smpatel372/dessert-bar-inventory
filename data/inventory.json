@@ -552,7 +552,7 @@
    "format": "50UN",
    "unit": "Each",
    "price": 1.5734000000000001,
-   "stock": 10,
+   "stock": 60,
    "min": 50,
    "max": 100,
    "orderFor": "Sagar",
@@ -994,7 +994,7 @@
    "format": "4X907GM",
    "unit": "Each",
    "price": 23.495,
-   "stock": 0,
+   "stock": 4,
    "min": 4,
    "max": 8,
    "orderFor": "Sagar",
@@ -4867,7 +4867,7 @@
   },
   {
    "id": "Pmxzcgez8d7w3",
-   "qty": 8,
+   "qty": 4,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5022,13 +5022,6 @@
   {
    "id": "Pmxzcgez8z5y9",
    "qty": 3,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8z7vw",
-   "qty": 90,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5323,10 +5316,442 @@
  ],
  "log": [
   {
-   "t": 1798234597468,
+   "t": 1798234745914,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "change": 1,
+   "stock": 60,
+   "note": "Added 1",
+   "by": "Sagar"
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234744713,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "change": 1,
+   "stock": 59,
+   "note": "Added 1"
+  },
+  {
+   "stock": 58,
+   "note": "Added 1",
+   "t": 1798234743914,
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar"
+  },
+  {
+   "stock": 57,
+   "note": "Added 1",
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234743053,
+   "by": "Sagar"
+  },
+  {
+   "stock": 56,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234742413,
+   "note": "Added 1",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234741017,
+   "stock": 55,
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "change": 1,
+   "note": "Added 1",
+   "stock": 54,
+   "t": 1798234740604,
+   "by": "Sagar"
+  },
+  {
+   "change": 1,
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 53,
+   "t": 1798234740175,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "stock": 52,
+   "note": "Added 1",
+   "t": 1798234739754,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "t": 1798234739348,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "change": 1,
+   "by": "Sagar",
+   "note": "Added 1",
+   "stock": 51
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "stock": 50,
+   "t": 1798234739148,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 49,
+   "change": 1,
+   "t": 1798234738654,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "stock": 48,
+   "note": "Added 1",
+   "t": 1798234738156,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234737663,
+   "note": "Added 1",
+   "stock": 47
+  },
+  {
+   "note": "Added 1",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "stock": 46,
+   "change": 1,
+   "t": 1798234737249,
+   "by": "Sagar"
+  },
+  {
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234736857,
+   "note": "Added 1",
+   "stock": 45,
+   "by": "Sagar"
+  },
+  {
+   "stock": 44,
+   "change": 1,
+   "by": "Sagar",
+   "note": "Added 1",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234736464
+  },
+  {
+   "change": 1,
+   "t": 1798234736065,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 43
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234735638,
+   "note": "Added 1",
+   "stock": 42
+  },
+  {
+   "stock": 41,
+   "note": "Added 1",
+   "t": 1798234735244,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "t": 1798234735052,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "change": 1,
+   "by": "Sagar",
+   "note": "Added 1",
+   "stock": 40
+  },
+  {
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar",
+   "t": 1798234734680,
+   "stock": 39,
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "stock": 38,
+   "note": "Added 1",
+   "t": 1798234734316,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "stock": 37,
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798234733924,
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798234733496,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "note": "Added 1",
+   "stock": 36
+  },
+  {
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234733090,
+   "stock": 35,
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1
+  },
+  {
+   "stock": 34,
+   "note": "Added 1",
+   "change": 1,
+   "t": 1798234732882,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar"
+  },
+  {
+   "stock": 33,
+   "by": "Sagar",
+   "t": 1798234732497,
+   "change": 1,
+   "note": "Added 1",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "t": 1798234732322,
+   "stock": 32,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "note": "Added 1",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "t": 1798234732134,
+   "by": "Sagar",
+   "stock": 31,
+   "note": "Added 1",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "change": 1
+  },
+  {
+   "note": "Added 1",
+   "t": 1798234731940,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "stock": 30,
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "stock": 29,
+   "t": 1798234731583,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234731199,
+   "change": 1,
+   "stock": 28,
+   "by": "Sagar",
+   "note": "Added 1"
+  },
+  {
+   "stock": 27,
+   "by": "Sagar",
+   "t": 1798234731019,
+   "note": "Added 1",
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 26,
+   "change": 1,
+   "t": 1798234730663,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "note": "Added 1",
+   "stock": 25,
+   "t": 1798234730256,
+   "by": "Sagar"
+  },
+  {
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234729842,
+   "stock": 24,
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "stock": 23,
+   "note": "Added 1",
+   "change": 1,
+   "t": 1798234729478,
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798234729093,
+   "stock": 22,
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "stock": 21,
+   "note": "Added 1",
+   "t": 1798234728922,
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar"
+  },
+  {
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "by": "Sagar",
+   "stock": 20,
+   "t": 1798234728572,
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234728244,
+   "change": 1,
+   "note": "Added 1",
+   "stock": 19,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "note": "Added 1",
+   "stock": 18,
+   "t": 1798234727915
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234727595,
+   "stock": 17,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "note": "Added 1",
+   "change": 1
+  },
+  {
+   "note": "Added 1",
+   "t": 1798234727431,
+   "stock": 16,
+   "by": "Sagar",
+   "change": 1,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "note": "Added 1",
+   "t": 1798234727088,
+   "stock": 15
+  },
+  {
+   "note": "Added 1",
+   "t": 1798234726932,
+   "stock": 14,
+   "change": 1,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "t": 1798234726766,
+   "note": "Added 1",
+   "change": 1,
+   "stock": 13,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
+  },
+  {
+   "t": 1798234726325,
+   "by": "Sagar",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "stock": 12,
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234726174,
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "stock": 11,
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "stock": 4,
+   "note": "Added 1",
+   "t": 1798234705797,
+   "by": "Sagar",
+   "name": "CHOC KIT KAT CRUSHED 907G",
+   "change": 1
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234705193,
+   "change": 1,
+   "note": "Added 1",
+   "stock": 3,
+   "name": "CHOC KIT KAT CRUSHED 907G"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798234704727,
+   "name": "CHOC KIT KAT CRUSHED 907G",
+   "note": "Added 1",
+   "stock": 2
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "name": "CHOC KIT KAT CRUSHED 907G",
+   "note": "Added 1",
+   "stock": 1,
+   "t": 1798234703866
+  },
+  {
    "name": "NUTS WALNUT CRUMBS 1K",
    "change": 1,
    "stock": 4,
+   "t": 1798234597468,
    "note": "Added 1",
    "by": "Sagar"
   },
@@ -5689,199 +6114,7 @@
    "note": "Added 1",
    "change": 1,
    "by": "Sagar"
-  },
-  {
-   "stock": 10,
-   "note": "Added 1",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "change": 1,
-   "by": "Sagar",
-   "t": 1798233876529
-  },
-  {
-   "stock": 9,
-   "t": 1798233875930,
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "by": "Sagar",
-   "note": "Added 1",
-   "change": 1
-  },
-  {
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "t": 1798233875299,
-   "note": "Added 1",
-   "stock": 8,
-   "change": 1,
-   "by": "Sagar"
-  },
-  {
-   "by": "Sagar",
-   "note": "Added 1",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "t": 1798233874787,
-   "stock": 7,
-   "change": 1
-  },
-  {
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "note": "Added 1",
-   "stock": 6,
-   "change": 1,
-   "t": 1798233874217,
-   "by": "Sagar"
-  },
-  {
-   "t": 1798233873732,
-   "stock": 5,
-   "by": "Sagar",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "note": "Added 1",
-   "change": 1
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "t": 1798233873203,
-   "stock": 4,
-   "note": "Added 1"
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "t": 1798233872697,
-   "note": "Added 1",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "stock": 3
-  },
-  {
-   "change": 1,
-   "note": "Added 1",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "by": "Sagar",
-   "stock": 2,
-   "t": 1798233871971
-  },
-  {
-   "stock": 3,
-   "t": 1798233851007,
-   "name": "PEANUT BUTTER REESE'S POURABLE 2K",
-   "note": "Added 1",
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "t": 1798233848535,
-   "stock": 2,
-   "change": 1,
-   "by": "Sagar",
-   "name": "PEANUT BUTTER REESE'S POURABLE 2K",
-   "note": "Added 1"
-  },
-  {
-   "t": 1798233783784,
-   "stock": 3,
-   "by": "Sagar",
-   "note": "Added 1",
-   "name": "PUFFS EXTRACT ANISE ESA4001 4L",
-   "change": 1
-  },
-  {
-   "t": 1798233783171,
-   "change": 1,
-   "by": "Sagar",
-   "note": "Added 1",
-   "stock": 2,
-   "name": "PUFFS EXTRACT ANISE ESA4001 4L"
-  },
-  {
-   "stock": 3,
-   "change": 1,
-   "name": "PUFFS EXTRACT DARK VANILLA 4L",
-   "note": "Added 1",
-   "t": 1798233768793,
-   "by": "Sagar"
-  },
-  {
-   "stock": 2,
-   "change": 1,
-   "name": "PUFFS EXTRACT DARK VANILLA 4L",
-   "note": "Added 1",
-   "by": "Sagar",
-   "t": 1798233768344
-  },
-  {
-   "note": "Took 1 out",
-   "stock": 0,
-   "by": "",
-   "change": -1,
-   "name": "JCE LEMON MYLOS 1L",
-   "t": 1798058074075
-  },
-  {
-   "by": "",
-   "change": -1,
-   "t": 1798058019091,
-   "note": "Took 1 out",
-   "name": "CHOC KIT KAT CRUSHED 907G",
-   "stock": 0
-  },
-  {
-   "note": "Edited",
-   "t": 1798039848670,
-   "stock": 3,
-   "name": "PUFFS SALTED CARAMEL 3499051 1L",
-   "by": "",
-   "change": -1
-  },
-  {
-   "t": 1797877148160,
-   "note": "Excel update",
-   "stock": 0,
-   "change": 0,
-   "by": "",
-   "name": "Master list 2026-12-19 loaded (263 products)"
-  },
-  {
-   "t": 1797628717661,
-   "stock": 1,
-   "change": -1,
-   "note": "Took 1 out",
-   "by": "",
-   "name": "PUFFS BAGS PAPER HANDLE 250"
-  },
-  {
-   "name": "BAG PAPER WHITE 5LB WH105W 500",
-   "change": -1,
-   "stock": 1,
-   "note": "Took 1 out",
-   "by": "",
-   "t": 1797628712972
-  },
-  {
-   "stock": 2,
-   "note": "Added 1",
-   "change": 1,
-   "by": "",
-   "t": 1797628709827,
-   "name": "BAG PAPER WHITE 5LB WH105W 500"
-  },
-  {
-   "t": 1797628704202,
-   "note": "Took 1 out",
-   "by": "",
-   "stock": 2,
-   "name": "PUFFS BAGS PAPER HANDLE 250",
-   "change": -1
-  },
-  {
-   "change": 1,
-   "t": 1797628699461,
-   "name": "PUFFS BAGS PAPER HANDLE 250",
-   "stock": 3,
-   "by": "",
-   "note": "Added 1"
   }
  ],
- "updatedAt": 1798234657478
+ "updatedAt": 1798234805920
 }
