@@ -875,7 +875,7 @@
    "format": "20KG",
    "unit": "Each",
    "price": 35.73,
-   "stock": 1,
+   "stock": 2,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -960,7 +960,7 @@
    "format": "24X454GM",
    "unit": "Each",
    "price": 6.07125,
-   "stock": 15,
+   "stock": 48,
    "min": 24,
    "max": 48,
    "orderFor": "Sagar",
@@ -994,7 +994,7 @@
    "format": "4X907GM",
    "unit": "Each",
    "price": 23.495,
-   "stock": 4,
+   "stock": 8,
    "min": 4,
    "max": 8,
    "orderFor": "Sagar",
@@ -1011,7 +1011,7 @@
    "format": "13.6KG",
    "unit": "Each",
    "price": 261.88,
-   "stock": 4,
+   "stock": 12,
    "min": 6,
    "max": 12,
    "orderFor": "Sagar",
@@ -1113,7 +1113,7 @@
    "format": "12X2LB",
    "unit": "Each",
    "price": 5.9624999999999995,
-   "stock": 11,
+   "stock": 24,
    "min": 12,
    "max": 24,
    "orderFor": "Sagar",
@@ -4852,13 +4852,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez8d7w3",
-   "qty": 4,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez8ggbg",
    "qty": 3,
    "auto": true,
@@ -4868,20 +4861,6 @@
   {
    "id": "Pmxzcgez8hv5i",
    "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8jcmr",
-   "qty": 33,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8k2r8",
-   "qty": 8,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4910,13 +4889,6 @@
   {
    "id": "Pmxzcgez8pz1t",
    "qty": 250,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8qcmv",
-   "qty": 13,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4994,13 +4966,6 @@
   {
    "id": "Pmxzcgez8ziia",
    "qty": 2,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8zmne",
-   "qty": 1,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5253,12 +5218,52 @@
  ],
  "log": [
   {
-   "t": 1798236089942,
+   "t": 1798239795967,
+   "name": "ICING VIENOISERIE 1292341 2LB",
+   "change": 13,
+   "stock": 24,
+   "note": "Order arrived",
+   "by": "Sagar"
+  },
+  {
+   "by": "Sagar",
+   "t": 1798239793158,
+   "name": "CHOC SKOR CRSHD BULK 00412 2.7K",
+   "change": 8,
+   "stock": 12,
+   "note": "Order arrived"
+  },
+  {
+   "note": "Order arrived",
+   "stock": 8,
+   "by": "Sagar",
+   "t": 1798239790276,
+   "name": "CHOC KIT KAT CRUSHED 907G",
+   "change": 4
+  },
+  {
+   "name": "COOKIE OREO GRINDED SMALL 454G",
+   "by": "Sagar",
+   "change": 33,
+   "t": 1798239786358,
+   "note": "Order arrived",
+   "stock": 48
+  },
+  {
+   "stock": 2,
+   "t": 1798239772312,
+   "note": "Order arrived",
+   "by": "Sagar",
+   "change": 1,
+   "name": "SUGAR SPECIAL FINE K 20K"
+  },
+  {
+   "by": "Sagar",
    "name": "PUFFS FORK WOODEN CHIP",
    "change": 10000,
-   "stock": 4000,
+   "t": 1798236089942,
    "note": "Edited",
-   "by": "Sagar"
+   "stock": 4000
   },
   {
    "stock": 125,
@@ -6011,47 +6016,7 @@
    "t": 1798234831661,
    "stock": 5,
    "note": "Added 1"
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234831079,
-   "stock": 4,
-   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG"
-  },
-  {
-   "t": 1798234830491,
-   "by": "Sagar",
-   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
-   "change": 1,
-   "stock": 3,
-   "note": "Added 1"
-  },
-  {
-   "stock": 2,
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234830265,
-   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
-   "change": 1
-  },
-  {
-   "t": 1798234745914,
-   "by": "Sagar",
-   "stock": 60,
-   "change": 1,
-   "note": "Added 1",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "by": "Sagar",
-   "t": 1798234744713,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "change": 1,
-   "stock": 59,
-   "note": "Added 1"
   }
  ],
- "updatedAt": 1798238728302
+ "updatedAt": 1798239855973
 }
