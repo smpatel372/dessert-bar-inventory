@@ -1249,7 +1249,7 @@
    "format": "5X1LT",
    "unit": "Each",
    "price": 6.506,
-   "stock": 1,
+   "stock": 11,
    "min": 10,
    "max": 15,
    "orderFor": "Sagar",
@@ -1385,7 +1385,7 @@
    "format": "12KG",
    "unit": "Each",
    "price": 154.15,
-   "stock": 1,
+   "stock": 2,
    "min": 2,
    "max": 4,
    "orderFor": "Sagar",
@@ -1436,7 +1436,7 @@
    "format": "13KG",
    "unit": "Each",
    "price": 210.84,
-   "stock": 1,
+   "stock": 2,
    "min": 2,
    "max": 4,
    "orderFor": "Sagar",
@@ -1453,7 +1453,7 @@
    "format": "13KG",
    "unit": "Each",
    "price": 134.28,
-   "stock": 1,
+   "stock": 6,
    "min": 6,
    "max": 8,
    "orderFor": "Sagar",
@@ -1793,7 +1793,7 @@
    "format": "6X1KG",
    "unit": "Each",
    "price": 25.59,
-   "stock": 0,
+   "stock": 6,
    "min": 2,
    "max": 6,
    "orderFor": "Sagar",
@@ -1810,7 +1810,7 @@
    "format": "6X1KG",
    "unit": "Each",
    "price": 24.633333333333336,
-   "stock": 4,
+   "stock": 10,
    "min": 2,
    "max": 6,
    "orderFor": "Sagar",
@@ -3391,7 +3391,7 @@
    "format": "12X36OGM",
    "unit": "Each",
    "price": 3.6141666666666663,
-   "stock": 0,
+   "stock": 12,
    "min": 2,
    "max": 12,
    "orderFor": "Sagar",
@@ -3459,7 +3459,7 @@
    "format": "12X250GM",
    "unit": "Each",
    "price": 3.313333333333333,
-   "stock": 2,
+   "stock": 14,
    "min": 2,
    "max": 12,
    "orderFor": "Sagar",
@@ -4825,7 +4825,7 @@
   },
   {
    "id": "Pmxzcgez82em1",
-   "qty": 7,
+   "qty": 2,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4944,7 +4944,7 @@
   },
   {
    "id": "Pmxzcgez8r1ug",
-   "qty": 3,
+   "qty": 2,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4992,15 +4992,8 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez8xpxj",
-   "qty": 14,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez8xsjr",
-   "qty": 3,
+   "qty": 2,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5092,13 +5085,6 @@
   {
    "id": "Pmxzcgeza23ji",
    "qty": 2,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgeza2uvv",
-   "qty": 6,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5244,20 +5230,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgezc4fs9",
-   "qty": 10,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgezcb2a4",
-   "qty": 12,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgezdh6v7",
    "qty": 200,
    "auto": true,
@@ -5316,12 +5288,436 @@
  ],
  "log": [
   {
-   "t": 1798234833230,
-   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
+   "t": 1798235174847,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
    "change": 1,
-   "stock": 7,
+   "stock": 14,
    "note": "Added 1",
    "by": "Sagar"
+  },
+  {
+   "stock": 13,
+   "note": "Added 1",
+   "t": 1798235174457,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G"
+  },
+  {
+   "stock": 12,
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798235170022,
+   "change": 1,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G"
+  },
+  {
+   "t": 1798235169248,
+   "stock": 11,
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G"
+  },
+  {
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "stock": 10,
+   "t": 1798235168362,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "t": 1798235167883,
+   "stock": 9,
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G"
+  },
+  {
+   "change": 1,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "t": 1798235167663,
+   "note": "Added 1",
+   "stock": 8,
+   "by": "Sagar"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798235167291,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "note": "Added 1",
+   "stock": 7
+  },
+  {
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "change": 1,
+   "stock": 6,
+   "t": 1798235166920,
+   "by": "Sagar",
+   "note": "Added 1"
+  },
+  {
+   "t": 1798235166570,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1",
+   "stock": 5
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "note": "Added 1",
+   "stock": 4,
+   "t": 1798235166220
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798235165806,
+   "stock": 3,
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G"
+  },
+  {
+   "by": "Sagar",
+   "t": 1798235143796,
+   "name": "PUFFS DIP MILK 1K",
+   "change": 1,
+   "stock": 10,
+   "note": "Added 1"
+  },
+  {
+   "stock": 9,
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1,
+   "name": "PUFFS DIP MILK 1K",
+   "t": 1798235143057
+  },
+  {
+   "name": "PUFFS DIP MILK 1K",
+   "t": 1798235142617,
+   "stock": 8,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "stock": 7,
+   "note": "Added 1",
+   "by": "Sagar",
+   "change": 1,
+   "t": 1798235142445,
+   "name": "PUFFS DIP MILK 1K"
+  },
+  {
+   "change": 1,
+   "note": "Added 1",
+   "name": "PUFFS DIP MILK 1K",
+   "stock": 6,
+   "t": 1798235142260,
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 5,
+   "t": 1798235141860,
+   "change": 1,
+   "name": "PUFFS DIP MILK 1K"
+  },
+  {
+   "stock": 2,
+   "note": "Added 1",
+   "name": "PUFFS SPRD PRALINE BUENO 12K",
+   "t": 1798235122496,
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "stock": 6,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS DIP BUENO 1K",
+   "note": "Added 1",
+   "t": 1798235101805
+  },
+  {
+   "stock": 5,
+   "note": "Added 1",
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798235101173,
+   "name": "PUFFS DIP BUENO 1K"
+  },
+  {
+   "stock": 4,
+   "note": "Added 1",
+   "t": 1798235100583,
+   "name": "PUFFS DIP BUENO 1K",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "name": "PUFFS DIP BUENO 1K",
+   "t": 1798235099850,
+   "change": 1,
+   "stock": 3,
+   "by": "Sagar",
+   "note": "Added 1"
+  },
+  {
+   "stock": 2,
+   "note": "Added 1",
+   "change": 1,
+   "name": "PUFFS DIP BUENO 1K",
+   "t": 1798235099105,
+   "by": "Sagar"
+  },
+  {
+   "name": "PUFFS DIP BUENO 1K",
+   "by": "Sagar",
+   "t": 1798235098653,
+   "change": 1,
+   "stock": 1,
+   "note": "Added 1"
+  },
+  {
+   "stock": 11,
+   "change": 1,
+   "by": "Sagar",
+   "note": "Added 1",
+   "name": "PUFFS COULIS BANANA 1L",
+   "t": 1798235061180
+  },
+  {
+   "t": 1798235060293,
+   "note": "Added 1",
+   "name": "PUFFS COULIS BANANA 1L",
+   "stock": 10,
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "name": "PUFFS COULIS BANANA 1L",
+   "stock": 9,
+   "change": 1,
+   "t": 1798235059822,
+   "by": "Sagar"
+  },
+  {
+   "stock": 8,
+   "note": "Added 1",
+   "t": 1798235059085,
+   "name": "PUFFS COULIS BANANA 1L",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "by": "Sagar",
+   "t": 1798235058329,
+   "stock": 7,
+   "change": 1,
+   "name": "PUFFS COULIS BANANA 1L",
+   "note": "Added 1"
+  },
+  {
+   "by": "Sagar",
+   "stock": 6,
+   "change": 1,
+   "t": 1798235049647,
+   "name": "PUFFS COULIS BANANA 1L",
+   "note": "Added 1"
+  },
+  {
+   "stock": 5,
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798235048787,
+   "name": "PUFFS COULIS BANANA 1L",
+   "change": 1
+  },
+  {
+   "stock": 4,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1",
+   "name": "PUFFS COULIS BANANA 1L",
+   "t": 1798235047396
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798235046755,
+   "stock": 3,
+   "change": 1,
+   "name": "PUFFS COULIS BANANA 1L"
+  },
+  {
+   "by": "Sagar",
+   "name": "PUFFS COULIS BANANA 1L",
+   "change": 1,
+   "t": 1798235035058,
+   "note": "Added 1",
+   "stock": 2
+  },
+  {
+   "stock": 2,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS SPREAD PISTACHIO 13K",
+   "note": "Added 1",
+   "t": 1798234976949
+  },
+  {
+   "note": "Added 1",
+   "t": 1798234955348,
+   "stock": 6,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS WHITE CHOC SPRD 13K"
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 5,
+   "change": 1,
+   "name": "PUFFS WHITE CHOC SPRD 13K",
+   "t": 1798234954712
+  },
+  {
+   "stock": 4,
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798234952714,
+   "change": 1,
+   "name": "PUFFS WHITE CHOC SPRD 13K"
+  },
+  {
+   "stock": 3,
+   "name": "PUFFS WHITE CHOC SPRD 13K",
+   "note": "Added 1",
+   "t": 1798234952171,
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234951695,
+   "change": 1,
+   "note": "Added 1",
+   "stock": 2,
+   "name": "PUFFS WHITE CHOC SPRD 13K"
+  },
+  {
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "by": "Sagar",
+   "t": 1798234913147,
+   "change": 1,
+   "stock": 12,
+   "note": "Added 1"
+  },
+  {
+   "change": 1,
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "by": "Sagar",
+   "note": "Added 1",
+   "stock": 11,
+   "t": 1798234912447
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "stock": 10,
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "t": 1798234911682,
+   "by": "Sagar"
+  },
+  {
+   "change": 1,
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "t": 1798234910839,
+   "by": "Sagar",
+   "note": "Added 1",
+   "stock": 9
+  },
+  {
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "by": "Sagar",
+   "stock": 8,
+   "t": 1798234910675,
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "change": 1,
+   "note": "Added 1",
+   "t": 1798234910190,
+   "stock": 7,
+   "by": "Sagar"
+  },
+  {
+   "stock": 6,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "note": "Added 1",
+   "t": 1798234909269
+  },
+  {
+   "t": 1798234908801,
+   "by": "Sagar",
+   "change": 1,
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "note": "Added 1",
+   "stock": 5
+  },
+  {
+   "t": 1798234908591,
+   "by": "Sagar",
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "change": 1,
+   "stock": 4,
+   "note": "Added 1"
+  },
+  {
+   "by": "Sagar",
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "t": 1798234908393,
+   "change": 1,
+   "stock": 3,
+   "note": "Added 1"
+  },
+  {
+   "stock": 2,
+   "note": "Added 1",
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "t": 1798234908220,
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234904781,
+   "stock": 1,
+   "change": 1,
+   "name": "PUFFS SPRD CHOCO LOCO 360G",
+   "note": "Added 1"
+  },
+  {
+   "t": 1798234833230,
+   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1,
+   "stock": 7
   },
   {
    "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
@@ -5690,431 +6086,7 @@
    "t": 1798234728572,
    "change": 1,
    "note": "Added 1"
-  },
-  {
-   "by": "Sagar",
-   "t": 1798234728244,
-   "change": 1,
-   "note": "Added 1",
-   "stock": 19,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "note": "Added 1",
-   "stock": 18,
-   "t": 1798234727915
-  },
-  {
-   "by": "Sagar",
-   "t": 1798234727595,
-   "stock": 17,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "note": "Added 1",
-   "change": 1
-  },
-  {
-   "note": "Added 1",
-   "t": 1798234727431,
-   "stock": 16,
-   "by": "Sagar",
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "note": "Added 1",
-   "t": 1798234727088,
-   "stock": 15
-  },
-  {
-   "note": "Added 1",
-   "t": 1798234726932,
-   "stock": 14,
-   "change": 1,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "t": 1798234726766,
-   "note": "Added 1",
-   "change": 1,
-   "stock": 13,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "t": 1798234726325,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "stock": 12,
-   "change": 1,
-   "note": "Added 1"
-  },
-  {
-   "by": "Sagar",
-   "t": 1798234726174,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "stock": 11,
-   "change": 1,
-   "note": "Added 1"
-  },
-  {
-   "stock": 4,
-   "note": "Added 1",
-   "t": 1798234705797,
-   "by": "Sagar",
-   "name": "CHOC KIT KAT CRUSHED 907G",
-   "change": 1
-  },
-  {
-   "by": "Sagar",
-   "t": 1798234705193,
-   "change": 1,
-   "note": "Added 1",
-   "stock": 3,
-   "name": "CHOC KIT KAT CRUSHED 907G"
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "t": 1798234704727,
-   "name": "CHOC KIT KAT CRUSHED 907G",
-   "note": "Added 1",
-   "stock": 2
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "name": "CHOC KIT KAT CRUSHED 907G",
-   "note": "Added 1",
-   "stock": 1,
-   "t": 1798234703866
-  },
-  {
-   "name": "NUTS WALNUT CRUMBS 1K",
-   "change": 1,
-   "stock": 4,
-   "t": 1798234597468,
-   "note": "Added 1",
-   "by": "Sagar"
-  },
-  {
-   "t": 1798234596820,
-   "stock": 3,
-   "change": 1,
-   "name": "NUTS WALNUT CRUMBS 1K",
-   "note": "Added 1",
-   "by": "Sagar"
-  },
-  {
-   "note": "Added 1",
-   "by": "Sagar",
-   "stock": 2,
-   "change": 1,
-   "t": 1798234596194,
-   "name": "NUTS WALNUT CRUMBS 1K"
-  },
-  {
-   "t": 1798234570432,
-   "by": "Sagar",
-   "name": "BEV LOUX LEMON 2827 330ML",
-   "change": 1,
-   "stock": 10,
-   "note": "Added 1"
-  },
-  {
-   "note": "Added 1",
-   "change": 1,
-   "stock": 9,
-   "t": 1798234569659,
-   "name": "BEV LOUX LEMON 2827 330ML",
-   "by": "Sagar"
-  },
-  {
-   "stock": 8,
-   "change": 1,
-   "name": "BEV LOUX LEMON 2827 330ML",
-   "note": "Added 1",
-   "t": 1798234568893,
-   "by": "Sagar"
-  },
-  {
-   "stock": 7,
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234567859,
-   "change": 1,
-   "name": "BEV LOUX LEMON 2827 330ML"
-  },
-  {
-   "t": 1798234543365,
-   "stock": 8,
-   "change": 1,
-   "name": "JCE SIMPLY LEMONADE 1.54L",
-   "note": "Added 1",
-   "by": "Sagar"
-  },
-  {
-   "stock": 7,
-   "note": "Added 1",
-   "by": "Sagar",
-   "t": 1798234540870,
-   "name": "JCE SIMPLY LEMONADE 1.54L",
-   "change": 1
-  },
-  {
-   "t": 1798234540243,
-   "by": "Sagar",
-   "change": 1,
-   "note": "Added 1",
-   "stock": 6,
-   "name": "JCE SIMPLY LEMONADE 1.54L"
-  },
-  {
-   "stock": 5,
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234539525,
-   "name": "JCE SIMPLY LEMONADE 1.54L",
-   "change": 1
-  },
-  {
-   "stock": 4,
-   "change": 1,
-   "name": "JCE SIMPLY LEMONADE 1.54L",
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234538924
-  },
-  {
-   "stock": 3,
-   "name": "JCE SIMPLY LEMONADE 1.54L",
-   "note": "Added 1",
-   "change": 1,
-   "t": 1798234538320,
-   "by": "Sagar"
-  },
-  {
-   "name": "JCE LEMON MYLOS 1L",
-   "by": "Sagar",
-   "stock": 12,
-   "t": 1798234522425,
-   "change": 1,
-   "note": "Added 1"
-  },
-  {
-   "stock": 11,
-   "note": "Added 1",
-   "name": "JCE LEMON MYLOS 1L",
-   "t": 1798234521702,
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "t": 1798234521097,
-   "by": "Sagar",
-   "name": "JCE LEMON MYLOS 1L",
-   "change": 1,
-   "note": "Added 1",
-   "stock": 10
-  },
-  {
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234520577,
-   "stock": 9,
-   "name": "JCE LEMON MYLOS 1L",
-   "change": 1
-  },
-  {
-   "by": "Sagar",
-   "t": 1798234519561,
-   "name": "JCE LEMON MYLOS 1L",
-   "change": 1,
-   "stock": 8,
-   "note": "Added 1"
-  },
-  {
-   "stock": 7,
-   "note": "Added 1",
-   "t": 1798234518915,
-   "by": "Sagar",
-   "name": "JCE LEMON MYLOS 1L",
-   "change": 1
-  },
-  {
-   "name": "JCE LEMON MYLOS 1L",
-   "change": 1,
-   "stock": 6,
-   "t": 1798234518202,
-   "by": "Sagar",
-   "note": "Added 1"
-  },
-  {
-   "t": 1798234517569,
-   "name": "JCE LEMON MYLOS 1L",
-   "stock": 5,
-   "by": "Sagar",
-   "change": 1,
-   "note": "Added 1"
-  },
-  {
-   "stock": 4,
-   "by": "Sagar",
-   "change": 1,
-   "note": "Added 1",
-   "name": "JCE LEMON MYLOS 1L",
-   "t": 1798234517025
-  },
-  {
-   "change": 1,
-   "name": "JCE LEMON MYLOS 1L",
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234516460,
-   "stock": 3
-  },
-  {
-   "name": "JCE LEMON MYLOS 1L",
-   "by": "Sagar",
-   "change": 1,
-   "t": 1798234515648,
-   "stock": 2,
-   "note": "Added 1"
-  },
-  {
-   "change": 1,
-   "name": "JCE LEMON MYLOS 1L",
-   "t": 1798234512804,
-   "by": "Sagar",
-   "note": "Added 1",
-   "stock": 1
-  },
-  {
-   "note": "Added 1",
-   "change": 1,
-   "by": "Sagar",
-   "stock": 2,
-   "t": 1798234474945,
-   "name": "SYRUP PUR CANE SUG MONIN 750ML"
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "t": 1798233961966,
-   "note": "Added 1",
-   "stock": 11,
-   "name": "BISC LOTUS BISCOFF 250G"
-  },
-  {
-   "stock": 10,
-   "name": "BISC LOTUS BISCOFF 250G",
-   "change": 1,
-   "t": 1798233961163,
-   "note": "Added 1",
-   "by": "Sagar"
-  },
-  {
-   "by": "Sagar",
-   "stock": 9,
-   "t": 1798233960716,
-   "note": "Added 1",
-   "change": 1,
-   "name": "BISC LOTUS BISCOFF 250G"
-  },
-  {
-   "t": 1798233960240,
-   "stock": 8,
-   "name": "BISC LOTUS BISCOFF 250G",
-   "note": "Added 1",
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "t": 1798233959585,
-   "by": "Sagar",
-   "note": "Added 1",
-   "name": "BISC LOTUS BISCOFF 250G",
-   "change": 1,
-   "stock": 7
-  },
-  {
-   "change": 1,
-   "name": "BISC LOTUS BISCOFF 250G",
-   "by": "Sagar",
-   "t": 1798233958939,
-   "stock": 6,
-   "note": "Added 1"
-  },
-  {
-   "stock": 5,
-   "note": "Added 1",
-   "name": "BISC LOTUS BISCOFF 250G",
-   "change": 1,
-   "by": "Sagar",
-   "t": 1798233958208
-  },
-  {
-   "stock": 4,
-   "note": "Added 1",
-   "change": 1,
-   "by": "Sagar",
-   "name": "BISC LOTUS BISCOFF 250G",
-   "t": 1798233957595
-  },
-  {
-   "by": "Sagar",
-   "stock": 3,
-   "note": "Added 1",
-   "t": 1798233956937,
-   "name": "BISC LOTUS BISCOFF 250G",
-   "change": 1
-  },
-  {
-   "t": 1798233956173,
-   "by": "Sagar",
-   "change": 1,
-   "note": "Added 1",
-   "stock": 2,
-   "name": "BISC LOTUS BISCOFF 250G"
-  },
-  {
-   "change": 1,
-   "name": "NUT PISTACHIO N/SHELL PIE16018 1K",
-   "note": "Added 1",
-   "t": 1798233928525,
-   "stock": 3,
-   "by": "Sagar"
-  },
-  {
-   "stock": 2,
-   "t": 1798233928029,
-   "name": "NUT PISTACHIO N/SHELL PIE16018 1K",
-   "note": "Added 1",
-   "change": 1,
-   "by": "Sagar"
-  },
-  {
-   "name": "KATAIFI DRY ROASTED 10LB",
-   "note": "Added 1",
-   "change": 1,
-   "t": 1798233902138,
-   "stock": 2,
-   "by": "Sagar"
-  },
-  {
-   "stock": 17,
-   "by": "Sagar",
-   "note": "Added 1",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "t": 1798233880879,
-   "change": 1
   }
  ],
- "updatedAt": 1798234893237
+ "updatedAt": 1798235234854
 }
