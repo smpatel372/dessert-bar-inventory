@@ -212,7 +212,7 @@
    "format": "1000UN",
    "unit": "Each",
    "price": 0.010960000000000001,
-   "stock": 4000,
+   "stock": 14000,
    "min": 5000,
    "max": 10000,
    "orderFor": "Sagar",
@@ -399,7 +399,7 @@
    "format": "125UN",
    "unit": "Each",
    "price": 0.21688,
-   "stock": 125,
+   "stock": 1300,
    "min": 750,
    "max": 1250,
    "orderFor": "Sagar",
@@ -4803,13 +4803,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez81yov",
-   "qty": 6000,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez822sz",
    "qty": 1,
    "auto": true,
@@ -4959,13 +4952,6 @@
   {
    "id": "Pmxzcgez8w83z",
    "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8x4pq",
-   "qty": 1125,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5267,12 +5253,28 @@
  ],
  "log": [
   {
-   "t": 1798235985315,
-   "name": "PUFFS SALTED CARAMEL 3499051 1L",
+   "t": 1798236089942,
+   "name": "PUFFS FORK WOODEN CHIP",
+   "change": 10000,
+   "stock": 4000,
+   "note": "Edited",
+   "by": "Sagar"
+  },
+  {
+   "stock": 125,
+   "note": "Edited",
+   "by": "Sagar",
+   "t": 1798236048732,
+   "change": 1175,
+   "name": "PUFFS BOX CLAM"
+  },
+  {
+   "note": "Added 1",
    "change": 1,
    "stock": 7,
-   "note": "Added 1",
-   "by": "Sagar"
+   "t": 1798235985315,
+   "by": "Sagar",
+   "name": "PUFFS SALTED CARAMEL 3499051 1L"
   },
   {
    "change": 1,
@@ -6049,23 +6051,7 @@
    "change": 1,
    "stock": 59,
    "note": "Added 1"
-  },
-  {
-   "stock": 58,
-   "note": "Added 1",
-   "t": 1798234743914,
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar"
-  },
-  {
-   "stock": 57,
-   "note": "Added 1",
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234743053,
-   "by": "Sagar"
   }
  ],
- "updatedAt": 1798236045324
+ "updatedAt": 1798236149954
 }
