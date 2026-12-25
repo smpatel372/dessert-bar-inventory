@@ -4904,7 +4904,7 @@
    "id": "Pmxzcgez8p2ml",
    "qty": 200,
    "auto": true,
-   "edited": false,
+   "edited": true,
    "added": 1797982664670
   },
   {
@@ -6053,5 +6053,5 @@
    "note": "Added 1"
   }
  ],
- "updatedAt": 1798236149954
+ "updatedAt": 1798237861493
 }
