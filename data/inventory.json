@@ -790,7 +790,7 @@
    "format": "12X1LT",
    "unit": "Each",
    "price": 2.9066666666666667,
-   "stock": 0,
+   "stock": 12,
    "min": 12,
    "max": 24,
    "orderFor": "Sagar",
@@ -1164,7 +1164,7 @@
    "format": "3X1KG",
    "unit": "Each",
    "price": 15.663333333333334,
-   "stock": 1,
+   "stock": 4,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -1997,7 +1997,7 @@
    "format": "6X1.54LT",
    "unit": "Each",
    "price": 5.831666666666667,
-   "stock": 2,
+   "stock": 8,
    "min": 2,
    "max": 6,
    "orderFor": "Sagar",
@@ -2354,7 +2354,7 @@
    "format": "750ML",
    "unit": "Each",
    "price": 10.4,
-   "stock": 1,
+   "stock": 2,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -3051,7 +3051,7 @@
    "format": "6X330ML",
    "unit": "Each",
    "price": 1.155,
-   "stock": 6,
+   "stock": 10,
    "min": 6,
    "max": 12,
    "orderFor": "Sagar",
@@ -4846,7 +4846,7 @@
   },
   {
    "id": "Pmxzcgez89a53",
-   "qty": 24,
+   "qty": 12,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4868,13 +4868,6 @@
   {
    "id": "Pmxzcgez8d7w3",
    "qty": 8,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8euuz",
-   "qty": 1,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5132,13 +5125,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgezalnw8",
-   "qty": 4,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgezaoai8",
    "qty": 1,
    "auto": true,
@@ -5223,13 +5209,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgezbcqp1",
-   "qty": 6,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgezbmd2q",
    "qty": 15,
    "auto": true,
@@ -5266,13 +5245,6 @@
   },
   {
    "id": "Pmxzcgezbve1a",
-   "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgezbxzw8",
    "qty": 1,
    "auto": true,
    "edited": false,
@@ -5351,12 +5323,220 @@
  ],
  "log": [
   {
-   "t": 1798233961966,
-   "name": "BISC LOTUS BISCOFF 250G",
+   "t": 1798234597468,
+   "name": "NUTS WALNUT CRUMBS 1K",
    "change": 1,
-   "stock": 11,
+   "stock": 4,
    "note": "Added 1",
    "by": "Sagar"
+  },
+  {
+   "t": 1798234596820,
+   "stock": 3,
+   "change": 1,
+   "name": "NUTS WALNUT CRUMBS 1K",
+   "note": "Added 1",
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 2,
+   "change": 1,
+   "t": 1798234596194,
+   "name": "NUTS WALNUT CRUMBS 1K"
+  },
+  {
+   "t": 1798234570432,
+   "by": "Sagar",
+   "name": "BEV LOUX LEMON 2827 330ML",
+   "change": 1,
+   "stock": 10,
+   "note": "Added 1"
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "stock": 9,
+   "t": 1798234569659,
+   "name": "BEV LOUX LEMON 2827 330ML",
+   "by": "Sagar"
+  },
+  {
+   "stock": 8,
+   "change": 1,
+   "name": "BEV LOUX LEMON 2827 330ML",
+   "note": "Added 1",
+   "t": 1798234568893,
+   "by": "Sagar"
+  },
+  {
+   "stock": 7,
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234567859,
+   "change": 1,
+   "name": "BEV LOUX LEMON 2827 330ML"
+  },
+  {
+   "t": 1798234543365,
+   "stock": 8,
+   "change": 1,
+   "name": "JCE SIMPLY LEMONADE 1.54L",
+   "note": "Added 1",
+   "by": "Sagar"
+  },
+  {
+   "stock": 7,
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798234540870,
+   "name": "JCE SIMPLY LEMONADE 1.54L",
+   "change": 1
+  },
+  {
+   "t": 1798234540243,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1",
+   "stock": 6,
+   "name": "JCE SIMPLY LEMONADE 1.54L"
+  },
+  {
+   "stock": 5,
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234539525,
+   "name": "JCE SIMPLY LEMONADE 1.54L",
+   "change": 1
+  },
+  {
+   "stock": 4,
+   "change": 1,
+   "name": "JCE SIMPLY LEMONADE 1.54L",
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234538924
+  },
+  {
+   "stock": 3,
+   "name": "JCE SIMPLY LEMONADE 1.54L",
+   "note": "Added 1",
+   "change": 1,
+   "t": 1798234538320,
+   "by": "Sagar"
+  },
+  {
+   "name": "JCE LEMON MYLOS 1L",
+   "by": "Sagar",
+   "stock": 12,
+   "t": 1798234522425,
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "stock": 11,
+   "note": "Added 1",
+   "name": "JCE LEMON MYLOS 1L",
+   "t": 1798234521702,
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "t": 1798234521097,
+   "by": "Sagar",
+   "name": "JCE LEMON MYLOS 1L",
+   "change": 1,
+   "note": "Added 1",
+   "stock": 10
+  },
+  {
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234520577,
+   "stock": 9,
+   "name": "JCE LEMON MYLOS 1L",
+   "change": 1
+  },
+  {
+   "by": "Sagar",
+   "t": 1798234519561,
+   "name": "JCE LEMON MYLOS 1L",
+   "change": 1,
+   "stock": 8,
+   "note": "Added 1"
+  },
+  {
+   "stock": 7,
+   "note": "Added 1",
+   "t": 1798234518915,
+   "by": "Sagar",
+   "name": "JCE LEMON MYLOS 1L",
+   "change": 1
+  },
+  {
+   "name": "JCE LEMON MYLOS 1L",
+   "change": 1,
+   "stock": 6,
+   "t": 1798234518202,
+   "by": "Sagar",
+   "note": "Added 1"
+  },
+  {
+   "t": 1798234517569,
+   "name": "JCE LEMON MYLOS 1L",
+   "stock": 5,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1"
+  },
+  {
+   "stock": 4,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1",
+   "name": "JCE LEMON MYLOS 1L",
+   "t": 1798234517025
+  },
+  {
+   "change": 1,
+   "name": "JCE LEMON MYLOS 1L",
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234516460,
+   "stock": 3
+  },
+  {
+   "name": "JCE LEMON MYLOS 1L",
+   "by": "Sagar",
+   "change": 1,
+   "t": 1798234515648,
+   "stock": 2,
+   "note": "Added 1"
+  },
+  {
+   "change": 1,
+   "name": "JCE LEMON MYLOS 1L",
+   "t": 1798234512804,
+   "by": "Sagar",
+   "note": "Added 1",
+   "stock": 1
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "by": "Sagar",
+   "stock": 2,
+   "t": 1798234474945,
+   "name": "SYRUP PUR CANE SUG MONIN 750ML"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798233961966,
+   "note": "Added 1",
+   "stock": 11,
+   "name": "BISC LOTUS BISCOFF 250G"
   },
   {
    "stock": 10,
@@ -5703,5 +5883,5 @@
    "note": "Added 1"
   }
  ],
- "updatedAt": 1798234021976
+ "updatedAt": 1798234657478
 }
