@@ -467,7 +467,7 @@
    "format": "6000UN",
    "unit": "Each",
    "price": 0.011878333333333333,
-   "stock": 4000,
+   "stock": 10000,
    "min": 4000,
    "max": 10000,
    "orderFor": "Sagar",
@@ -4873,13 +4873,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez8zovh",
-   "qty": 6000,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgezba58s",
    "qty": 1,
    "auto": true,
@@ -4938,12 +4931,20 @@
  ],
  "log": [
   {
-   "t": 1798240360139,
-   "name": "18'' X 21'' T-SHIRT BAG/PLASTIC BAG 15LB",
-   "change": 1,
-   "stock": 2,
+   "t": 1798240952856,
+   "name": "PUFFS NAPKINS MPNAPK",
+   "change": 6000,
+   "stock": 10000,
    "note": "Order arrived",
    "by": "Sagar"
+  },
+  {
+   "t": 1798240360139,
+   "by": "Sagar",
+   "name": "18'' X 21'' T-SHIRT BAG/PLASTIC BAG 15LB",
+   "note": "Order arrived",
+   "change": 1,
+   "stock": 2
   },
   {
    "name": "FINE SUGAR 20KG",
@@ -5728,15 +5729,7 @@
    "change": 1,
    "t": 1798235142445,
    "name": "PUFFS DIP MILK 1K"
-  },
-  {
-   "change": 1,
-   "note": "Added 1",
-   "name": "PUFFS DIP MILK 1K",
-   "stock": 6,
-   "t": 1798235142260,
-   "by": "Sagar"
   }
  ],
- "updatedAt": 1798240420144
+ "updatedAt": 1798241012871
 }
