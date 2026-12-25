@@ -858,7 +858,7 @@
    "format": "100X145GM",
    "unit": "Each",
    "price": 1.9612,
-   "stock": 60,
+   "stock": 260,
    "min": 200,
    "max": 300,
    "orderFor": "Sagar",
@@ -1215,7 +1215,7 @@
    "format": "5X1LT",
    "unit": "Each",
    "price": 8.638,
-   "stock": 19,
+   "stock": 24,
    "min": 25,
    "max": 30,
    "orderFor": "Sagar",
@@ -1283,7 +1283,7 @@
    "format": "5X1LT",
    "unit": "Each",
    "price": 12.278,
-   "stock": 25,
+   "stock": 30,
    "min": 25,
    "max": 30,
    "orderFor": "Sagar",
@@ -4700,7 +4700,7 @@
    "format": "12X480GM",
    "unit": "Each",
    "price": 6.004166666666666,
-   "stock": 4,
+   "stock": 16,
    "min": 2,
    "max": 12,
    "orderFor": "Sagar",
@@ -4796,13 +4796,6 @@
  ],
  "cart": [
   {
-   "id": "Pmxzcgez81il7",
-   "qty": 5,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez81qvf",
    "qty": 1,
    "auto": true,
@@ -4832,7 +4825,7 @@
   },
   {
    "id": "Pmxzcgez85gq3",
-   "qty": 11,
+   "qty": 6,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4875,13 +4868,6 @@
   {
    "id": "Pmxzcgez8ggbg",
    "qty": 3,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8gmwd",
-   "qty": 240,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5281,12 +5267,108 @@
  ],
  "log": [
   {
-   "t": 1798235291391,
-   "name": "PUFFS FLOUR 20K",
+   "t": 1798235632356,
+   "name": "PUFFS POUTINE SAUCE 480G",
+   "change": 12,
+   "stock": 4,
+   "note": "Edited",
+   "by": "Sagar"
+  },
+  {
+   "t": 1798235606007,
+   "change": 200,
+   "by": "Sagar",
+   "name": "PUFFS SEAS LOUKOUMADES 145G",
+   "stock": 60,
+   "note": "Edited"
+  },
+  {
+   "stock": 24,
+   "name": "PUFFS CHEESECAKE ICING 1L",
+   "note": "Added 1",
+   "t": 1798235574803,
    "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "name": "PUFFS CHEESECAKE ICING 1L",
+   "stock": 23,
+   "change": 1,
+   "t": 1798235574194,
+   "by": "Sagar"
+  },
+  {
+   "name": "PUFFS CHEESECAKE ICING 1L",
+   "by": "Sagar",
+   "change": 1,
+   "t": 1798235573127,
+   "stock": 22,
+   "note": "Added 1"
+  },
+  {
+   "by": "Sagar",
+   "t": 1798235572589,
+   "note": "Added 1",
+   "change": 1,
+   "stock": 21,
+   "name": "PUFFS CHEESECAKE ICING 1L"
+  },
+  {
+   "stock": 20,
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798235571961,
+   "name": "PUFFS CHEESECAKE ICING 1L",
+   "change": 1
+  },
+  {
    "stock": 30,
    "note": "Added 1",
+   "t": 1798235534978,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS COULIS STRAWBERRY 1L"
+  },
+  {
+   "t": 1798235534171,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1",
+   "stock": 29,
+   "name": "PUFFS COULIS STRAWBERRY 1L"
+  },
+  {
+   "stock": 28,
+   "note": "Added 1",
+   "t": 1798235533407,
+   "name": "PUFFS COULIS STRAWBERRY 1L",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "stock": 27,
+   "name": "PUFFS COULIS STRAWBERRY 1L",
+   "change": 1,
+   "t": 1798235532768,
+   "note": "Added 1",
    "by": "Sagar"
+  },
+  {
+   "stock": 26,
+   "note": "Added 1",
+   "by": "Sagar",
+   "change": 1,
+   "t": 1798235532542,
+   "name": "PUFFS COULIS STRAWBERRY 1L"
+  },
+  {
+   "name": "PUFFS FLOUR 20K",
+   "t": 1798235291391,
+   "stock": 30,
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1
   },
   {
    "stock": 29,
@@ -5983,103 +6065,7 @@
    "name": "ROLL CASH THERMAL 3 1/8 X 210'",
    "by": "Sagar",
    "change": 1
-  },
-  {
-   "t": 1798234739348,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "change": 1,
-   "by": "Sagar",
-   "note": "Added 1",
-   "stock": 51
-  },
-  {
-   "note": "Added 1",
-   "change": 1,
-   "stock": 50,
-   "t": 1798234739148,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar"
-  },
-  {
-   "note": "Added 1",
-   "by": "Sagar",
-   "stock": 49,
-   "change": 1,
-   "t": 1798234738654,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "stock": 48,
-   "note": "Added 1",
-   "t": 1798234738156,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234737663,
-   "note": "Added 1",
-   "stock": 47
-  },
-  {
-   "note": "Added 1",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "stock": 46,
-   "change": 1,
-   "t": 1798234737249,
-   "by": "Sagar"
-  },
-  {
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234736857,
-   "note": "Added 1",
-   "stock": 45,
-   "by": "Sagar"
-  },
-  {
-   "stock": 44,
-   "change": 1,
-   "by": "Sagar",
-   "note": "Added 1",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234736464
-  },
-  {
-   "change": 1,
-   "t": 1798234736065,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "note": "Added 1",
-   "by": "Sagar",
-   "stock": 43
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234735638,
-   "note": "Added 1",
-   "stock": 42
-  },
-  {
-   "stock": 41,
-   "note": "Added 1",
-   "t": 1798234735244,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "t": 1798234735052,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "change": 1,
-   "by": "Sagar",
-   "note": "Added 1",
-   "stock": 40
   }
  ],
- "updatedAt": 1798235351402
+ "updatedAt": 1798235692929
 }
