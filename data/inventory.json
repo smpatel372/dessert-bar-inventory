@@ -4931,12 +4931,12 @@
  ],
  "log": [
   {
-   "t": 1798240952856,
    "name": "PUFFS NAPKINS MPNAPK",
    "change": 6000,
+   "t": 1798240952856,
+   "by": "Sagar",
    "stock": 10000,
-   "note": "Order arrived",
-   "by": "Sagar"
+   "note": "Order arrived"
   },
   {
    "t": 1798240360139,
@@ -5731,5 +5731,5 @@
    "name": "PUFFS DIP MILK 1K"
   }
  ],
- "updatedAt": 1798241012871
+ "updatedAt": 1798241082399
 }
