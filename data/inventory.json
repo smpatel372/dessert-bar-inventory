@@ -807,7 +807,7 @@
    "format": "2X4LT",
    "unit": "Each",
    "price": 27.315,
-   "stock": 1,
+   "stock": 3,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -824,7 +824,7 @@
    "format": "2X4LT",
    "unit": "Each",
    "price": 21.99,
-   "stock": 1,
+   "stock": 3,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -4915,13 +4915,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez8hi11",
-   "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez8hv5i",
    "qty": 1,
    "auto": true,
@@ -4965,13 +4958,6 @@
   },
   {
    "id": "Pmxzcgez8lwpq",
-   "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8nibg",
    "qty": 1,
    "auto": true,
    "edited": false,
@@ -5400,6 +5386,38 @@
  ],
  "log": [
   {
+   "t": 1798233783784,
+   "name": "PUFFS EXTRACT ANISE ESA4001 4L",
+   "change": 1,
+   "stock": 3,
+   "note": "Added 1",
+   "by": "Sagar"
+  },
+  {
+   "t": 1798233783171,
+   "change": 1,
+   "by": "Sagar",
+   "note": "Added 1",
+   "stock": 2,
+   "name": "PUFFS EXTRACT ANISE ESA4001 4L"
+  },
+  {
+   "stock": 3,
+   "change": 1,
+   "name": "PUFFS EXTRACT DARK VANILLA 4L",
+   "note": "Added 1",
+   "t": 1798233768793,
+   "by": "Sagar"
+  },
+  {
+   "stock": 2,
+   "change": 1,
+   "name": "PUFFS EXTRACT DARK VANILLA 4L",
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798233768344
+  },
+  {
    "note": "Took 1 out",
    "stock": 0,
    "by": "",
@@ -5472,5 +5490,5 @@
    "note": "Added 1"
   }
  ],
- "updatedAt": 1798229888005
+ "updatedAt": 1798233843797
 }
