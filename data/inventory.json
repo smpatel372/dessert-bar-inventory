@@ -926,7 +926,7 @@
    "format": "10X250GM",
    "unit": "Each",
    "price": 3.633,
-   "stock": 1,
+   "stock": 11,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -1062,7 +1062,7 @@
    "format": "16X225GM",
    "unit": "Each",
    "price": 1.988125,
-   "stock": 1,
+   "stock": 17,
    "min": 10,
    "max": 20,
    "orderFor": "Sagar",
@@ -1130,7 +1130,7 @@
    "format": "10LB",
    "unit": "Each",
    "price": 118.67,
-   "stock": 1,
+   "stock": 2,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -1147,7 +1147,7 @@
    "format": "1KG",
    "unit": "Each",
    "price": 67.41,
-   "stock": 1,
+   "stock": 3,
    "min": 1,
    "max": 2,
    "orderFor": "Sagar",
@@ -1181,7 +1181,7 @@
    "format": "2KG",
    "unit": "Each",
    "price": 25.17,
-   "stock": 1,
+   "stock": 3,
    "min": 2,
    "max": 4,
    "orderFor": "Sagar",
@@ -4831,13 +4831,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez83l13",
-   "qty": 19,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez85gq3",
    "qty": 11,
    "auto": true,
@@ -4859,13 +4852,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez8a0u8",
-   "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez8b6vm",
    "qty": 13,
    "auto": true,
@@ -4882,13 +4868,6 @@
   {
    "id": "Pmxzcgez8d7w3",
    "qty": 8,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8dly9",
-   "qty": 3,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -4922,22 +4901,8 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez8j69d",
-   "qty": 1,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez8jcmr",
    "qty": 33,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
-   "id": "Pmxzcgez8jgnf",
-   "qty": 1,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5386,12 +5351,260 @@
  ],
  "log": [
   {
-   "t": 1798233783784,
-   "name": "PUFFS EXTRACT ANISE ESA4001 4L",
+   "t": 1798233961966,
+   "name": "BISC LOTUS BISCOFF 250G",
    "change": 1,
-   "stock": 3,
+   "stock": 11,
    "note": "Added 1",
    "by": "Sagar"
+  },
+  {
+   "stock": 10,
+   "name": "BISC LOTUS BISCOFF 250G",
+   "change": 1,
+   "t": 1798233961163,
+   "note": "Added 1",
+   "by": "Sagar"
+  },
+  {
+   "by": "Sagar",
+   "stock": 9,
+   "t": 1798233960716,
+   "note": "Added 1",
+   "change": 1,
+   "name": "BISC LOTUS BISCOFF 250G"
+  },
+  {
+   "t": 1798233960240,
+   "stock": 8,
+   "name": "BISC LOTUS BISCOFF 250G",
+   "note": "Added 1",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "t": 1798233959585,
+   "by": "Sagar",
+   "note": "Added 1",
+   "name": "BISC LOTUS BISCOFF 250G",
+   "change": 1,
+   "stock": 7
+  },
+  {
+   "change": 1,
+   "name": "BISC LOTUS BISCOFF 250G",
+   "by": "Sagar",
+   "t": 1798233958939,
+   "stock": 6,
+   "note": "Added 1"
+  },
+  {
+   "stock": 5,
+   "note": "Added 1",
+   "name": "BISC LOTUS BISCOFF 250G",
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798233958208
+  },
+  {
+   "stock": 4,
+   "note": "Added 1",
+   "change": 1,
+   "by": "Sagar",
+   "name": "BISC LOTUS BISCOFF 250G",
+   "t": 1798233957595
+  },
+  {
+   "by": "Sagar",
+   "stock": 3,
+   "note": "Added 1",
+   "t": 1798233956937,
+   "name": "BISC LOTUS BISCOFF 250G",
+   "change": 1
+  },
+  {
+   "t": 1798233956173,
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1",
+   "stock": 2,
+   "name": "BISC LOTUS BISCOFF 250G"
+  },
+  {
+   "change": 1,
+   "name": "NUT PISTACHIO N/SHELL PIE16018 1K",
+   "note": "Added 1",
+   "t": 1798233928525,
+   "stock": 3,
+   "by": "Sagar"
+  },
+  {
+   "stock": 2,
+   "t": 1798233928029,
+   "name": "NUT PISTACHIO N/SHELL PIE16018 1K",
+   "note": "Added 1",
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "name": "KATAIFI DRY ROASTED 10LB",
+   "note": "Added 1",
+   "change": 1,
+   "t": 1798233902138,
+   "stock": 2,
+   "by": "Sagar"
+  },
+  {
+   "stock": 17,
+   "by": "Sagar",
+   "note": "Added 1",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "t": 1798233880879,
+   "change": 1
+  },
+  {
+   "t": 1798233880263,
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "note": "Added 1",
+   "by": "Sagar",
+   "change": 1,
+   "stock": 16
+  },
+  {
+   "stock": 15,
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "note": "Added 1",
+   "t": 1798233879661,
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "change": 1,
+   "note": "Added 1",
+   "by": "Sagar",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "t": 1798233878928,
+   "stock": 14
+  },
+  {
+   "stock": 13,
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "note": "Added 1",
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798233878131
+  },
+  {
+   "t": 1798233877747,
+   "change": 1,
+   "by": "Sagar",
+   "note": "Added 1",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "stock": 12
+  },
+  {
+   "stock": 11,
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "t": 1798233877220,
+   "note": "Added 1",
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "stock": 10,
+   "note": "Added 1",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798233876529
+  },
+  {
+   "stock": 9,
+   "t": 1798233875930,
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1
+  },
+  {
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "t": 1798233875299,
+   "note": "Added 1",
+   "stock": 8,
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "by": "Sagar",
+   "note": "Added 1",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "t": 1798233874787,
+   "stock": 7,
+   "change": 1
+  },
+  {
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "note": "Added 1",
+   "stock": 6,
+   "change": 1,
+   "t": 1798233874217,
+   "by": "Sagar"
+  },
+  {
+   "t": 1798233873732,
+   "stock": 5,
+   "by": "Sagar",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "note": "Added 1",
+   "change": 1
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "t": 1798233873203,
+   "stock": 4,
+   "note": "Added 1"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "t": 1798233872697,
+   "note": "Added 1",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "stock": 3
+  },
+  {
+   "change": 1,
+   "note": "Added 1",
+   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
+   "by": "Sagar",
+   "stock": 2,
+   "t": 1798233871971
+  },
+  {
+   "stock": 3,
+   "t": 1798233851007,
+   "name": "PEANUT BUTTER REESE'S POURABLE 2K",
+   "note": "Added 1",
+   "by": "Sagar",
+   "change": 1
+  },
+  {
+   "t": 1798233848535,
+   "stock": 2,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PEANUT BUTTER REESE'S POURABLE 2K",
+   "note": "Added 1"
+  },
+  {
+   "t": 1798233783784,
+   "stock": 3,
+   "by": "Sagar",
+   "note": "Added 1",
+   "name": "PUFFS EXTRACT ANISE ESA4001 4L",
+   "change": 1
   },
   {
    "t": 1798233783171,
@@ -5490,5 +5703,5 @@
    "note": "Added 1"
   }
  ],
- "updatedAt": 1798233843797
+ "updatedAt": 1798234021976
 }
