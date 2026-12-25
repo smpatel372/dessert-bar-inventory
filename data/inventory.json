@@ -5170,7 +5170,7 @@
    "id": "Pmxzcgezbp7w3",
    "qty": 3,
    "auto": true,
-   "edited": false,
+   "edited": true,
    "added": 1797982664670
   },
   {
@@ -5231,9 +5231,9 @@
   },
   {
    "id": "Pmxzcgezgy20f",
-   "qty": 1,
+   "qty": 2,
    "auto": true,
-   "edited": false,
+   "edited": true,
    "added": 1797982664670
   },
   {
@@ -6053,5 +6053,5 @@
    "note": "Added 1"
   }
  ],
- "updatedAt": 1798238355646
+ "updatedAt": 1798238728302
 }
