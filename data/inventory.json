@@ -841,7 +841,7 @@
    "format": "20KG",
    "unit": "Each",
    "price": 22.01,
-   "stock": 10,
+   "stock": 30,
    "min": 25,
    "max": 30,
    "orderFor": "Sagar",
@@ -5020,13 +5020,6 @@
    "added": 1797982664670
   },
   {
-   "id": "Pmxzcgez8zggq",
-   "qty": 20,
-   "auto": true,
-   "edited": false,
-   "added": 1797982664670
-  },
-  {
    "id": "Pmxzcgez8ziia",
    "qty": 2,
    "auto": true,
@@ -5288,12 +5281,172 @@
  ],
  "log": [
   {
-   "t": 1798235174847,
-   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "t": 1798235291391,
+   "name": "PUFFS FLOUR 20K",
    "change": 1,
-   "stock": 14,
+   "stock": 30,
    "note": "Added 1",
    "by": "Sagar"
+  },
+  {
+   "stock": 29,
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798235290400,
+   "change": 1,
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "t": 1798235289374,
+   "stock": 28,
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1,
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "stock": 27,
+   "name": "PUFFS FLOUR 20K",
+   "t": 1798235288617,
+   "by": "Sagar"
+  },
+  {
+   "note": "Added 1",
+   "name": "PUFFS FLOUR 20K",
+   "t": 1798235287870,
+   "stock": 26,
+   "change": 1,
+   "by": "Sagar"
+  },
+  {
+   "name": "PUFFS FLOUR 20K",
+   "t": 1798235287488,
+   "change": 1,
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 25
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "t": 1798235286895,
+   "stock": 24,
+   "by": "Sagar",
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "t": 1798235286387,
+   "note": "Added 1",
+   "name": "PUFFS FLOUR 20K",
+   "by": "Sagar",
+   "stock": 23,
+   "change": 1
+  },
+  {
+   "change": 1,
+   "note": "Added 1",
+   "by": "Sagar",
+   "t": 1798235285809,
+   "stock": 22,
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "stock": 21,
+   "note": "Added 1",
+   "t": 1798235284940,
+   "change": 1,
+   "name": "PUFFS FLOUR 20K",
+   "by": "Sagar"
+  },
+  {
+   "stock": 20,
+   "note": "Added 1",
+   "t": 1798235284395,
+   "by": "Sagar",
+   "name": "PUFFS FLOUR 20K",
+   "change": 1
+  },
+  {
+   "stock": 19,
+   "by": "Sagar",
+   "t": 1798235283795,
+   "note": "Added 1",
+   "change": 1,
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "stock": 18,
+   "by": "Sagar",
+   "t": 1798235283319,
+   "change": 1,
+   "note": "Added 1",
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "note": "Added 1",
+   "change": 1,
+   "stock": 17,
+   "t": 1798235282783,
+   "name": "PUFFS FLOUR 20K",
+   "by": "Sagar"
+  },
+  {
+   "name": "PUFFS FLOUR 20K",
+   "by": "Sagar",
+   "change": 1,
+   "note": "Added 1",
+   "stock": 16,
+   "t": 1798235282291
+  },
+  {
+   "name": "PUFFS FLOUR 20K",
+   "t": 1798235281820,
+   "change": 1,
+   "stock": 15,
+   "by": "Sagar",
+   "note": "Added 1"
+  },
+  {
+   "change": 1,
+   "name": "PUFFS FLOUR 20K",
+   "t": 1798235281356,
+   "by": "Sagar",
+   "note": "Added 1",
+   "stock": 14
+  },
+  {
+   "note": "Added 1",
+   "t": 1798235280915,
+   "stock": 13,
+   "by": "Sagar",
+   "change": 1,
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 12,
+   "change": 1,
+   "t": 1798235280471,
+   "name": "PUFFS FLOUR 20K"
+  },
+  {
+   "stock": 11,
+   "note": "Added 1",
+   "change": 1,
+   "t": 1798235280265,
+   "name": "PUFFS FLOUR 20K",
+   "by": "Sagar"
+  },
+  {
+   "stock": 14,
+   "by": "Sagar",
+   "t": 1798235174847,
+   "note": "Added 1",
+   "name": "PUFFS WAFER ROLLS HAZELNUT 250G",
+   "change": 1
   },
   {
    "stock": 13,
@@ -5926,167 +6079,7 @@
    "by": "Sagar",
    "note": "Added 1",
    "stock": 40
-  },
-  {
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar",
-   "t": 1798234734680,
-   "stock": 39,
-   "change": 1,
-   "note": "Added 1"
-  },
-  {
-   "stock": 38,
-   "note": "Added 1",
-   "t": 1798234734316,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "stock": 37,
-   "note": "Added 1",
-   "by": "Sagar",
-   "t": 1798234733924,
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "change": 1,
-   "by": "Sagar",
-   "t": 1798234733496,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "note": "Added 1",
-   "stock": 36
-  },
-  {
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234733090,
-   "stock": 35,
-   "by": "Sagar",
-   "note": "Added 1",
-   "change": 1
-  },
-  {
-   "stock": 34,
-   "note": "Added 1",
-   "change": 1,
-   "t": 1798234732882,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar"
-  },
-  {
-   "stock": 33,
-   "by": "Sagar",
-   "t": 1798234732497,
-   "change": 1,
-   "note": "Added 1",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "t": 1798234732322,
-   "stock": 32,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "note": "Added 1",
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "t": 1798234732134,
-   "by": "Sagar",
-   "stock": 31,
-   "note": "Added 1",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "change": 1
-  },
-  {
-   "note": "Added 1",
-   "t": 1798234731940,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "stock": 30,
-   "change": 1,
-   "by": "Sagar"
-  },
-  {
-   "note": "Added 1",
-   "change": 1,
-   "stock": 29,
-   "t": 1798234731583,
-   "by": "Sagar",
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234731199,
-   "change": 1,
-   "stock": 28,
-   "by": "Sagar",
-   "note": "Added 1"
-  },
-  {
-   "stock": 27,
-   "by": "Sagar",
-   "t": 1798234731019,
-   "note": "Added 1",
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "note": "Added 1",
-   "by": "Sagar",
-   "stock": 26,
-   "change": 1,
-   "t": 1798234730663,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "note": "Added 1",
-   "stock": 25,
-   "t": 1798234730256,
-   "by": "Sagar"
-  },
-  {
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234729842,
-   "stock": 24,
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "stock": 23,
-   "note": "Added 1",
-   "change": 1,
-   "t": 1798234729478,
-   "by": "Sagar"
-  },
-  {
-   "note": "Added 1",
-   "by": "Sagar",
-   "t": 1798234729093,
-   "stock": 22,
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "stock": 21,
-   "note": "Added 1",
-   "t": 1798234728922,
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar"
-  },
-  {
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar",
-   "stock": 20,
-   "t": 1798234728572,
-   "change": 1,
-   "note": "Added 1"
   }
  ],
- "updatedAt": 1798235234854
+ "updatedAt": 1798235351402
 }
