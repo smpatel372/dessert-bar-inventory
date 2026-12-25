@@ -1334,7 +1334,7 @@
    "format": "5X1LT",
    "unit": "Each",
    "price": 10.048,
-   "stock": 2,
+   "stock": 7,
    "min": 10,
    "max": 15,
    "orderFor": "Sagar",
@@ -4846,7 +4846,7 @@
   },
   {
    "id": "Pmxzcgez8b6vm",
-   "qty": 13,
+   "qty": 8,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5267,12 +5267,52 @@
  ],
  "log": [
   {
-   "t": 1798235632356,
-   "name": "PUFFS POUTINE SAUCE 480G",
-   "change": 12,
-   "stock": 4,
-   "note": "Edited",
+   "t": 1798235985315,
+   "name": "PUFFS SALTED CARAMEL 3499051 1L",
+   "change": 1,
+   "stock": 7,
+   "note": "Added 1",
    "by": "Sagar"
+  },
+  {
+   "change": 1,
+   "name": "PUFFS SALTED CARAMEL 3499051 1L",
+   "by": "Sagar",
+   "t": 1798235984725,
+   "stock": 6,
+   "note": "Added 1"
+  },
+  {
+   "stock": 5,
+   "note": "Added 1",
+   "t": 1798235984235,
+   "change": 1,
+   "by": "Sagar",
+   "name": "PUFFS SALTED CARAMEL 3499051 1L"
+  },
+  {
+   "change": 1,
+   "note": "Added 1",
+   "by": "Sagar",
+   "stock": 4,
+   "t": 1798235983624,
+   "name": "PUFFS SALTED CARAMEL 3499051 1L"
+  },
+  {
+   "t": 1798235982683,
+   "stock": 3,
+   "name": "PUFFS SALTED CARAMEL 3499051 1L",
+   "by": "Sagar",
+   "note": "Added 1",
+   "change": 1
+  },
+  {
+   "change": 12,
+   "name": "PUFFS POUTINE SAUCE 480G",
+   "by": "Sagar",
+   "t": 1798235632356,
+   "stock": 4,
+   "note": "Edited"
   },
   {
    "t": 1798235606007,
@@ -6025,47 +6065,7 @@
    "name": "ROLL CASH THERMAL 3 1/8 X 210'",
    "t": 1798234743053,
    "by": "Sagar"
-  },
-  {
-   "stock": 56,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "t": 1798234742413,
-   "note": "Added 1",
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "by": "Sagar",
-   "note": "Added 1",
-   "t": 1798234741017,
-   "stock": 55,
-   "change": 1,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "change": 1,
-   "note": "Added 1",
-   "stock": 54,
-   "t": 1798234740604,
-   "by": "Sagar"
-  },
-  {
-   "change": 1,
-   "note": "Added 1",
-   "by": "Sagar",
-   "stock": 53,
-   "t": 1798234740175,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
-  },
-  {
-   "stock": 52,
-   "note": "Added 1",
-   "t": 1798234739754,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
-   "by": "Sagar",
-   "change": 1
   }
  ],
- "updatedAt": 1798235692929
+ "updatedAt": 1798236045324
 }
