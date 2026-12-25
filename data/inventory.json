@@ -1368,7 +1368,7 @@
    "format": "13KG",
    "unit": "Each",
    "price": 102,
-   "stock": 1,
+   "stock": 7,
    "min": 8,
    "max": 10,
    "orderFor": "Sagar",
@@ -4986,7 +4986,7 @@
   },
   {
    "id": "Pmxzcgez8x8io",
-   "qty": 9,
+   "qty": 3,
    "auto": true,
    "edited": false,
    "added": 1797982664670
@@ -5316,12 +5316,60 @@
  ],
  "log": [
   {
-   "t": 1798234745914,
-   "name": "ROLL CASH THERMAL 3 1/8 X 210'",
+   "t": 1798234833230,
+   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
    "change": 1,
-   "stock": 60,
+   "stock": 7,
    "note": "Added 1",
    "by": "Sagar"
+  },
+  {
+   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
+   "change": 1,
+   "stock": 6,
+   "t": 1798234832280,
+   "note": "Added 1",
+   "by": "Sagar"
+  },
+  {
+   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
+   "by": "Sagar",
+   "change": 1,
+   "t": 1798234831661,
+   "stock": 5,
+   "note": "Added 1"
+  },
+  {
+   "change": 1,
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234831079,
+   "stock": 4,
+   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG"
+  },
+  {
+   "t": 1798234830491,
+   "by": "Sagar",
+   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
+   "change": 1,
+   "stock": 3,
+   "note": "Added 1"
+  },
+  {
+   "stock": 2,
+   "by": "Sagar",
+   "note": "Added 1",
+   "t": 1798234830265,
+   "name": "PUFFS SPRD CHOC/HAZELNUT 1636 13KG",
+   "change": 1
+  },
+  {
+   "t": 1798234745914,
+   "by": "Sagar",
+   "stock": 60,
+   "change": 1,
+   "note": "Added 1",
+   "name": "ROLL CASH THERMAL 3 1/8 X 210'"
   },
   {
    "by": "Sagar",
@@ -6066,55 +6114,7 @@
    "name": "COOKIE PETIT BEURRE CLASSIC 225G",
    "t": 1798233880879,
    "change": 1
-  },
-  {
-   "t": 1798233880263,
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "note": "Added 1",
-   "by": "Sagar",
-   "change": 1,
-   "stock": 16
-  },
-  {
-   "stock": 15,
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "note": "Added 1",
-   "t": 1798233879661,
-   "by": "Sagar",
-   "change": 1
-  },
-  {
-   "change": 1,
-   "note": "Added 1",
-   "by": "Sagar",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "t": 1798233878928,
-   "stock": 14
-  },
-  {
-   "stock": 13,
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "note": "Added 1",
-   "change": 1,
-   "by": "Sagar",
-   "t": 1798233878131
-  },
-  {
-   "t": 1798233877747,
-   "change": 1,
-   "by": "Sagar",
-   "note": "Added 1",
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "stock": 12
-  },
-  {
-   "stock": 11,
-   "name": "COOKIE PETIT BEURRE CLASSIC 225G",
-   "t": 1798233877220,
-   "note": "Added 1",
-   "change": 1,
-   "by": "Sagar"
   }
  ],
- "updatedAt": 1798234805920
+ "updatedAt": 1798234893237
 }
